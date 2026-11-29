@@ -970,3 +970,34 @@
       7px 7px;
   }
 }
+
+/* Textile discret et surpiqûres pour les surfaces des applications Buni. */
+.buni-textile {
+  --buni-textile-weave:
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--color-avs-accent, #1d1d1b) 4%, transparent) 0 1px,
+      transparent 1px 5px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--color-avs-accent, #1d1d1b) 3%, transparent) 0 1px,
+      transparent 1px 5px
+    );
+  background-image: var(--buni-textile-weave);
+  background-size: 5px 5px, 5px 5px;
+}
+
+.buni-textile :is(header, footer, .avs-card, main [class*='rounded-xl'][class*='border'], main [class*='rounded-2xl'][class*='border']) {
+  border-style: dashed;
+}
+
+.buni-textile .avs-card {
+  background-image: var(--buni-textile-weave);
+  background-size: 5px 5px, 5px 5px;
+}
+
+.buni-textile :is(.bg-avs-secondary, .bg-avs-secondary-dark):not([class*='avs-pattern-']) {
+  background-image: var(--buni-textile-weave);
+  background-size: 5px 5px, 5px 5px;
+}
