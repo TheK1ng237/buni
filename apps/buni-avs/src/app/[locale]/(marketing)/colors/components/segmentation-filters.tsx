@@ -1,6 +1,7 @@
 'use client';
 
 import { Combo, FilterType, FilterValue } from '../data';
+import { useTranslations } from '@/i18n';
 
 export function SegmentationFilters({
   combos,
@@ -11,6 +12,7 @@ export function SegmentationFilters({
   activeFilters: Partial<Record<FilterType, FilterValue>>;
   onFilterChange: (type: FilterType, value: FilterValue) => void;
 }) {
+  const t = useTranslations('colors.filters');
   const regions = Array.from(new Set(combos.map((c) => c.region).filter((val): val is string => Boolean(val))));
   
   // Filter cultures based on selected region
@@ -51,7 +53,7 @@ export function SegmentationFilters({
         onChange={(e) => onFilterChange(type, e.target.value as FilterValue)}
         className="rounded-lg border border-avs-accent/10 bg-avs-secondary px-3 py-2.5 text-sm text-avs-accent outline-none transition focus:border-avs-primary focus:ring-2 focus:ring-avs-primary/10"
       >
-        <option value="">Tous</option>
+        <option value="">{t('all')}</option>
         {options.map((opt) => (
           <option key={opt} value={opt}>
             {opt}
@@ -64,9 +66,9 @@ export function SegmentationFilters({
   return (
     <div className="rounded-xl border border-avs-accent/9 bg-avs-accent/2 p-4">
       <div className="flex flex-col gap-3 md:flex-row md:items-end md:gap-4">
-        <FilterGroup type="region" options={regions} label="Région" />
-        <FilterGroup type="culture" options={cultures} label="Culture" />
-        <FilterGroup type="theme" options={themes} label="Thème" />
+        <FilterGroup type="region" options={regions} label={t('region')} />
+        <FilterGroup type="culture" options={cultures} label={t('culture')} />
+        <FilterGroup type="theme" options={themes} label={t('theme')} />
       </div>
     </div>
   );

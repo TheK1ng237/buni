@@ -64,6 +64,7 @@ type NavChild = BaseNavItem & {
   href: string; // obligatoire pour un enfant
   icon: string;
   desc: string;
+  isNew?: boolean;
 };
 
 type NavItem = BaseNavItem & {
@@ -199,6 +200,7 @@ function getNavItems(t: any): NavItem[] {
           icon: 'pi pi-compass',
           desc: 'Explorez leur signification et leur contexte culturel',
           available: true,
+          isNew: true,
         },
         {
           href: '/colors',
@@ -351,6 +353,7 @@ function PremiumModal({ isOpen, onClose, t }: { isOpen: boolean; onClose: () => 
 function NavDropdown({ item, onPremiumClick, onItemClick }: NavDropdownProps) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const navT = useTranslations('nav');
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const openMenu = () => {
@@ -441,7 +444,14 @@ function NavDropdown({ item, onPremiumClick, onItemClick }: NavDropdownProps) {
                           >
                             <i className={child.icon} />
                           </div>
-                          <span className="text-avs-accent text-sm font-bold">{child.label}</span>
+                              <span className="flex items-center gap-2 text-avs-accent text-sm font-bold">
+                                {child.label}
+                                {child.isNew && (
+                                  <span className="rounded-full bg-avs-primary px-1.5 py-0.5 font-mono text-[8px] font-bold leading-none text-avs-secondary">
+                                    {navT('new')}
+                                  </span>
+                                )}
+                              </span>
                           <span className="text-avs-accent/35 mt-0.5 text-[11px] leading-tight">
                             {child.desc}
                           </span>
@@ -502,10 +512,13 @@ function NavDropdown({ item, onPremiumClick, onItemClick }: NavDropdownProps) {
                         <i className={child.icon} />
                       </div>
                       <div className="min-w-0 text-left">
-                        <p
-                          className={`text-sm font-semibold ${isActive ? 'text-avs-primary' : 'text-avs-accent'}`}
-                        >
+                        <p className={`flex items-center gap-2 text-sm font-semibold ${isActive ? 'text-avs-primary' : 'text-avs-accent'}`}>
                           {child.label}
+                          {child.isNew && (
+                            <span className="rounded-full bg-avs-primary px-1.5 py-0.5 font-mono text-[8px] font-bold leading-none text-avs-secondary">
+                              {navT('new')}
+                            </span>
+                          )}
                         </p>
                         <p className="text-avs-accent/35 mt-0.5 truncate text-xs">{child.desc}</p>
                       </div>
@@ -709,6 +722,8 @@ function MobileLink({
   href,
   icon: Icon,
   label,
+  newLabel,
+  isNew,
   isActive,
   onClick,
   isExternal,
@@ -718,6 +733,8 @@ function MobileLink({
   href: string;
   icon: typeof Layers;
   label: string;
+  newLabel?: string;
+  isNew?: boolean;
   isActive?: boolean;
   onClick?: () => void;
   isExternal?: boolean;
@@ -731,7 +748,12 @@ function MobileLink({
         className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition-all duration-150 text-avs-accent/55 hover:bg-avs-accent/4 hover:text-avs-accent"
       >
         <Icon size={17} aria-hidden />
-        {label}
+        <span>{label}</span>
+        {isNew && newLabel && (
+          <span className="ml-auto rounded-full bg-avs-primary px-1.5 py-0.5 font-mono text-[8px] font-bold leading-none text-avs-secondary">
+            {newLabel}
+          </span>
+        )}
       </button>
     );
   }
@@ -993,6 +1015,13 @@ export function Header() {
                         isActive: pathname === '/patterns',
                       },
                       {
+                        href: '/symbols',
+                        icon: Sparkles,
+                        label: 'Encyclopédie des symboles',
+                        isActive: pathname.endsWith('/symbols'),
+                        isNew: true,
+                      },
+                      {
                         href: '/colors',
                         icon: Users,
                         label: 'Palettes & Token',
@@ -1005,7 +1034,7 @@ export function Header() {
                         isActive: pathname === '/contributors',
                       },
                     ].map((item) => (
-                      <MobileLink key={item.href} {...item} onClick={() => setMobileOpen(false)} />
+                      <MobileLink key={item.href} {...item} newLabel={navT('new')} onClick={() => setMobileOpen(false)} />
                     ))}
                   </MobileSection>
 

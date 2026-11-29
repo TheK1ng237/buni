@@ -19,6 +19,7 @@
     "home": "Accueil",
     "products": "Produits",
     "community": "Communauté",
+    "new": "Nouveau",
     "templates": "Templates",
     "docs": "Docs",
     "about": "À propos",
@@ -2891,5 +2892,33 @@
       "realtimeTitle": "Aperçu en temps réel",
       "progress": "Progression"
     }
+  },
+  "colors": {
+    "hero": {
+      "title": "Palettes de couleurs africaines",
+      "description": "Explorez des harmonies inspirées des textiles, des territoires et des pigments du continent."
+    },
+    "stats": {
+      "combos": "Palettes",
+      "colors": "Couleurs",
+      "regions": "Régions",
+      "cultures": "Cultures",
+      "formats": "Formats"
+    },
+    "filters": {
+      "label": "Affiner les palettes",
+      "region": "Région",
+      "culture": "Culture",
+      "theme": "Thème",
+      "all": "Toutes",
+      "selectCombo": "Choisir une palette",
+      "filtered": "{count, plural, =0 {Aucun résultat} one {# résultat} other {# résultats}}",
+      "reset": "Réinitialiser"
+    },
+    "createCombo": "Créer une palette",
+    "culturalContextLabel": "Contexte culturel",
+    "region": "Région",
+    "culture": "Culture",
+    "theme": "Thème"
   }
 }
