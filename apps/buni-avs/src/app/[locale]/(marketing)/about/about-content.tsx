@@ -151,16 +151,6 @@ const fadeUp = {
   transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const },
 };
 
-function SectionLabel({ children, tone = 'accent' }: { children: React.ReactNode; tone?: 'accent' | 'secondary' }) {
-  const text = tone === 'accent' ? 'text-avs-primary' : 'text-avs-primary';
-  return (
-    <motion.div {...fadeUp} className="mb-4 flex items-center gap-3">
-      <div className="h-px w-8 bg-avs-primary" aria-hidden />
-      <span className={`font-mono text-[9px] tracking-[0.26em] uppercase ${text}`}>{children}</span>
-    </motion.div>
-  );
-}
-
 // ─────────────────────────────────────────────────────────────────────────────
 // PAGE CONTENT
 // ─────────────────────────────────────────────────────────────────────────────
@@ -249,7 +239,6 @@ export function AboutContent() {
       <section aria-labelledby="problem-title" className="relative overflow-hidden border-b border-avs-accent/9 bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[1fr_0.9fr]">
           <div>
-            <SectionLabel>{t('problem.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="problem-title"
@@ -301,7 +290,6 @@ export function AboutContent() {
         />
         <div className="relative mx-auto max-w-6xl">
           <div className="mb-14 max-w-2xl">
-            <SectionLabel>{t('response.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="response-title"
@@ -324,7 +312,6 @@ export function AboutContent() {
       <section aria-labelledby="method-title" className="border-b border-avs-accent/9 bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
-            <SectionLabel>{t('method.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="method-title"
@@ -343,7 +330,6 @@ export function AboutContent() {
       <section aria-labelledby="principles-title" className="border-b border-avs-accent/9 bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <div className="mb-4">
-            <SectionLabel>{t('principles.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="principles-title"
@@ -366,7 +352,6 @@ export function AboutContent() {
       <section aria-labelledby="numbers-title" className="border-b border-avs-accent/9 bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-14 text-center">
-            <SectionLabel>{t('stats.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="numbers-title"
@@ -391,7 +376,6 @@ export function AboutContent() {
         />
         <div className="relative mx-auto max-w-5xl">
           <div className="mb-6 text-center">
-            <SectionLabel>{t('roadmap.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="roadmap-title"
@@ -413,7 +397,6 @@ export function AboutContent() {
       <section aria-labelledby="team-title" className="bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-14 text-center">
-            <SectionLabel>{t('team.label')}</SectionLabel>
             <motion.h2
               {...fadeUp}
               id="team-title"
@@ -443,7 +426,6 @@ export function AboutContent() {
           aria-hidden
         />
         <div className="relative mx-auto max-w-3xl text-center">
-          <SectionLabel>{t('vision.label')}</SectionLabel>
           <motion.h2
             {...fadeUp}
             id="vision-title"

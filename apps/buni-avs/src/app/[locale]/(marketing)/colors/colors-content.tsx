@@ -94,10 +94,6 @@ export function ColorsContent() {
         <div className="relative mx-auto w-full max-w-7xl">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between w-full">
             <div>
-              <div className="mb-4 flex items-center gap-3">
-                <div className="h-px w-8 bg-avs-primary" aria-hidden />
-                <span className="font-mono text-[9px] font-bold tracking-[0.26em] uppercase text-avs-primary">{t('hero.label')}</span>
-              </div>
               <h1
                 className="font-display font-black leading-none text-avs-accent"
                 style={{ fontSize: 'clamp(2rem,5vw,3.5rem)', letterSpacing: '-0.03em' }}

@@ -78,9 +78,6 @@ export function DocumentationHome() {
           aria-hidden
         />
         <div className="relative mx-auto max-w-2xl text-center">
-          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="font-mono text-[10px] font-bold uppercase tracking-[0.22em] text-avs-primary">
-            {t('hero.label')}
-          </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}

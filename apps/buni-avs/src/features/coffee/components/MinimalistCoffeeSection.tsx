@@ -136,12 +136,6 @@ export function MinimalistCoffeeSection() {
         >
         {/* Heading */}
         <div className="mb-6">
-          <div className="mb-2 flex items-center gap-2">
-            
-            <span className="text-avs-primary font-mono text-[10px] tracking-[0.2em] uppercase font-bold">
-              {t('header.eyebrow')}
-            </span>
-          </div>
           <h1
             className="font-display text-avs-accent leading-tight font-extrabold"
             style={{ fontSize: 'clamp(1.5rem, 3.5vw, 2.25rem)', letterSpacing: '-0.02em' }}
