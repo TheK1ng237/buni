@@ -50,13 +50,25 @@ const itemFade = {
 // SUB-COMPONENTS
 // ─────────────────────────────────────────────────────────────────────────────
 
-function SectionLabel({ label }: { label: string }) {
+function SectionLabel({ label, headingId }: { label: string; headingId?: string }) {
+  const labelContent = (
+    <>
+      
+      {label}
+    </>
+  );
+
   return (
-    <div className="mb-8 flex items-center gap-3">
-      <div className="h-px w-10 bg-avs-primary/60" aria-hidden />
-      <span className="font-mono text-[9px] tracking-[.28em] uppercase text-avs-primary">
-        {label}
-      </span>
+    <div className="mb-8 flex items-center">
+      {headingId ? (
+        <h2 id={headingId} className="flex items-center gap-3 font-display text-lg font-semibold leading-tight text-avs-primary">
+          {labelContent}
+        </h2>
+      ) : (
+        <p className="flex items-center gap-3 font-display text-lg font-semibold leading-tight text-avs-primary">
+          {labelContent}
+        </p>
+      )}
     </div>
   );
 }
@@ -240,7 +252,7 @@ export default function HomePage() {
           
           <div className="mx-auto max-w-7xl">
             <div className="mb-8 flex items-center justify-between">
-              <SectionLabel label={t('gallery.label')} />
+              <SectionLabel label={t('gallery.label')} headingId="gallery-title" />
               <Link
                 href={'/patterns' as Route}
                 className="flex items-center gap-1.5 text-xs font-semibold text-avs-accent/45 hover:text-avs-primary transition-colors"
@@ -443,7 +455,7 @@ export default function HomePage() {
         {/* ══ § 6 — BENTO ═════════════════════════════════════════════════ */}
         <section aria-labelledby="bento-title" className="px-6 pt-20 pb-24 lg:px-8 bg-avs-secondary">
           <div className="mx-auto max-w-6xl">
-            <SectionLabel label={t('bento.label')} />
+            <SectionLabel label={t('bento.label')} headingId="bento-title" />
             <motion.div
               initial="initial"
               whileInView="animate"
@@ -474,7 +486,7 @@ export default function HomePage() {
 
                   <div className="relative flex h-full flex-col justify-between p-7">
                     <div>
-                      <p className={`mb-3 font-mono text-[8px] tracking-[.22em] uppercase opacity-85 ${card.eyeClass}`}>
+                      <p className={`mb-3 text-xs font-medium tracking-wide opacity-85 ${card.eyeClass}`}>
                         {card.eyebrow}
                       </p>
                       <h3 className={`font-display text-xl leading-tight font-bold ${card.titleClass}`} style={{ letterSpacing: '-0.015em' }}>
@@ -532,7 +544,7 @@ export default function HomePage() {
         {/* ══ § 7 — TESTIMONIALS ══════════════════════════════════════════ */}
         <section aria-labelledby="testimonials-title" className="px-6 py-24 lg:px-8 bg-avs-secondary-dark">
           <div className="mx-auto max-w-6xl">
-            <SectionLabel label={t('testimonials.label')} />
+            <SectionLabel label={t('testimonials.label')} headingId="testimonials-title" />
             <motion.div
               initial="initial"
               whileInView="animate"
