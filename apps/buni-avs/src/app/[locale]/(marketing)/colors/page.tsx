@@ -1,18 +1,18 @@
 import { ColorsContent } from './colors-content';
 
 export const metadata = {
-  title: 'Color Picker Africain | Buni',
-  description: 'Combinaisons de couleurs africaines inspirées de textiles et pigments traditionnels. Filtrez par région, culture et thème.',
+  title: 'Palettes de couleurs AVS | Buni',
+  description: 'Palettes de démonstration AVS. Aucune provenance ou signification culturelle n’est attribuée sans source vérifiable.',
   openGraph: {
-    title: 'Color Picker Africain | Buni',
-    description: 'Combinaisons de couleurs africaines inspirées de textiles et pigments traditionnels.',
+    title: 'Palettes de couleurs AVS | Buni',
+    description: 'Palettes de démonstration AVS, sans attribution culturelle non vérifiée.',
     type: 'website',
     locale: 'fr_FR',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Color Picker Africain | Buni',
-    description: 'Combinaisons de couleurs africaines inspirées de textiles et pigments traditionnels.',
+    title: 'Palettes de couleurs AVS | Buni',
+    description: 'Palettes de démonstration AVS, sans attribution culturelle non vérifiée.',
   },
 };
 

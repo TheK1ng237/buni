@@ -149,21 +149,6 @@
         "desc": "Download color, typography and spacing tokens for your tools"
       }
     },
-    "testimonials": {
-      "label": "They use AVS",
-      "ama": {
-        "quote": "AVS is the reference I've been waiting for for 10 years. Every pixel is documented with its cultural source.",
-        "role": "Kente Weaver · Kumasi"
-      },
-      "njoya": {
-        "quote": "My sultanate's Ndop finally standardized. AVS preserves what time risked erasing.",
-        "role": "Ndop Weaver · Foumban"
-      },
-      "amara": {
-        "quote": "As a designer, it's my first source. Tokens ready for Figma in two clicks.",
-        "role": "Design Director · Dakar"
-      }
-    },
     "cta": {
       "title1": "Let's build",
       "title2": "the standard",
@@ -174,11 +159,6 @@
     }
   },
   "login": {
-    "testimonials": {
-      "a": "First African reference tool.",
-      "n": "Essential for every creator.",
-      "f": "The standard we've been waiting for."
-    },
     "quote": {
       "line1": "The identity of a people",
       "line2": "is read in their patterns.",
@@ -484,53 +464,6 @@
             "Sustainable funding model",
             "Official certification « AVS Verified »"
           ]
-        }
-      }
-    },
-    "team": {
-      "label": "Heritage guardians",
-      "title": "Faces behind the standard",
-      "subtitle": "A distributed team across the continent, united by the same conviction.",
-      "guardians": {
-        "amara": {
-          "name": "Dr. Amara Diop",
-          "role": "Founder & Ethnographic Director",
-          "origin": "🇸🇳 Dakar",
-          "expertise": "West African textiles",
-          "motifName": "Wax Dakar",
-          "quote": "A pattern without its source is just decoration. Our work always starts with the name of the village."
-        },
-        "ngozi": {
-          "name": "Ngozi Okonkwo",
-          "role": "Design & Standard Director",
-          "origin": "🇳🇬 Lagos",
-          "expertise": "Design systems",
-          "motifName": "Kente Royale",
-          "quote": "A standard is only useful if designers adopt it without thinking. That's our requirement."
-        },
-        "jeanPaul": {
-          "name": "Jean-Paul Kamdem",
-          "role": "Lead Engineering & Archiving",
-          "origin": "🇨🇲 Yaoundé",
-          "expertise": "Architecture & data",
-          "motifName": "Ndop Sultan",
-          "quote": "Every token we publish must be auditable in twenty years. We build to last."
-        },
-        "aicha": {
-          "name": "Aïcha Ben Salah",
-          "role": "North Africa Research",
-          "origin": "🇹🇳 Tunis",
-          "expertise": "Berber iconography",
-          "motifName": "Bogolan Fanga",
-          "quote": "North Africa is often absent from the continent's visual narratives. We correct this, pattern by pattern."
-        },
-        "thabo": {
-          "name": "Thabo Mokoena",
-          "role": "Community & Artisan Partnerships",
-          "origin": "🇿🇦 Jo'burg",
-          "expertise": "Artisan relations",
-          "motifName": "Adinkra Sankofa",
-          "quote": "Sankofa: go back and fetch what you left behind. That's literally our mission."
         }
       }
     },

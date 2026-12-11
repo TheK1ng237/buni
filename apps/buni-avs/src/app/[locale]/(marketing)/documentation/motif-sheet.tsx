@@ -16,7 +16,7 @@ export interface MotifData {
   symbolism: string;
   history: string;
   variants: { name: string; pattern: string; note: string }[];
-  bibliography: { author: string; work: string; year: string }[];
+  bibliography: { label: string; url: string }[];
 }
 
 const TAB_IDS = ['identite', 'symbolique', 'histoire', 'variantes', 'bibliographie'] as const;
@@ -112,8 +112,10 @@ export function MotifSheet({ motif }: { motif: MotifData }) {
         {tab === 'bibliographie' && (
           <ol className="space-y-2.5 text-sm text-avs-accent/75">
             {motif.bibliography.map((b) => (
-              <li key={`${b.author}-${b.year}`} className="border-l-2 border-avs-accent/10 pl-3">
-                {b.author} — <em>{b.work}</em> ({b.year})
+              <li key={b.url} className="border-l-2 border-avs-accent/10 pl-3">
+                <a href={b.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-avs-primary">
+                  {b.label}
+                </a>
               </li>
             ))}
           </ol>

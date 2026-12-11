@@ -29,7 +29,7 @@ type PatternFamily = {
   name: string; // display name
   country: string;
   flag: string; // ISO-ish 2-letter tag used as a mono label
-  symbolism: string;
+  visualDescription: string;
   colors: readonly [string, string, string, string];
 };
 
@@ -40,7 +40,7 @@ const PATTERNS: readonly PatternFamily[] = PATTERN_CATALOG.map((pattern) => ({
   name: pattern.name,
   country: pattern.origin,
   flag: pattern.flag,
-  symbolism: pattern.symbolism,
+  visualDescription: pattern.visualDescription,
   colors: pattern.colors,
 }));
 
@@ -241,7 +241,7 @@ function PatternInspector({
         </div>
       </div>
 
-      {/* inspector readout — hex tokens (click to copy), symbolism, formats */}
+      {/* Inspector readout — palette values and visual description */}
       <div className="px-3 pb-3 sm:px-4 sm:pb-4">
         <p
           className="mb-2 font-mono text-[7px] tracking-[.18em] uppercase sm:text-[8px]"
@@ -275,7 +275,7 @@ function PatternInspector({
 
         <div className="mt-2 flex items-center justify-between sm:mt-3">
           <p className="text-[10px] sm:text-[11px]" style={{ color: 'rgba(245,235,224,.55)' }}>
-            {active.symbolism}
+            {active.visualDescription}
           </p>
           <div className="flex gap-0.5 sm:gap-1">
             {['SVG', 'CSS', 'JSON', 'PNG'].map((f) => (

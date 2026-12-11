@@ -423,7 +423,13 @@ export function PatternSheet({ pattern }: { pattern: any }) {
                     <span className="text-avs-primary mt-0.5 shrink-0 font-mono text-[10px] font-black">
                       [{i + 1}]
                     </span>
-                    <p className="text-avs-accent/70 text-sm leading-relaxed">{s}</p>
+                    <p className="text-avs-accent/70 text-sm leading-relaxed">
+                      {/^https?:\/\//i.test(s) ? (
+                        <a href={s} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-avs-primary">
+                          {s}
+                        </a>
+                      ) : s}
+                    </p>
                   </div>
                 ))}
               </div>

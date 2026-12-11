@@ -9,7 +9,6 @@ import { useTranslations } from '@/i18n';
 import { PrincipleRow } from './principle-row';
 
 import { RoadmapTimeline, type RoadmapPhase } from './roadmap-timeline';
-import { GuardianCard } from './guardian-card';
 import { InfrastructureGrid } from './infrastructure-grid';
 import { MethodPipeline } from './method-pipeline';
 import { StatsComposition } from './stats-composition';
@@ -42,34 +41,6 @@ const getPrinciples = (t: (key: string) => string) => [
     title: t('principles.traceability.title'),
     color: '#2A4A6B',
     text: t('principles.traceability.text'),
-  },
-] as const;
-
-const getGuardians = (t: (key: string) => string) => [
-  {
-    name: t('team.guardians.amara.name'), role: t('team.guardians.amara.role'), origin: t('team.guardians.amara.origin'),
-    expertise: t('team.guardians.amara.expertise'), motifName: t('team.guardians.amara.motifName'), pattern: 'avs-pattern-wax-dakar',
-    quote: t('team.guardians.amara.quote'),
-  },
-  {
-    name: t('team.guardians.ngozi.name'), role: t('team.guardians.ngozi.role'), origin: t('team.guardians.ngozi.origin'),
-    expertise: t('team.guardians.ngozi.expertise'), motifName: t('team.guardians.ngozi.motifName'), pattern: 'avs-pattern-kente-royale',
-    quote: t('team.guardians.ngozi.quote'),
-  },
-  {
-    name: t('team.guardians.jeanPaul.name'), role: t('team.guardians.jeanPaul.role'), origin: t('team.guardians.jeanPaul.origin'),
-    expertise: t('team.guardians.jeanPaul.expertise'), motifName: t('team.guardians.jeanPaul.motifName'), pattern: 'avs-pattern-ndop-sultan',
-    quote: t('team.guardians.jeanPaul.quote'),
-  },
-  {
-    name: t('team.guardians.aicha.name'), role: t('team.guardians.aicha.role'), origin: t('team.guardians.aicha.origin'),
-    expertise: t('team.guardians.aicha.expertise'), motifName: t('team.guardians.aicha.motifName'), pattern: 'avs-pattern-bogolan-fanga',
-    quote: t('team.guardians.aicha.quote'),
-  },
-  {
-    name: t('team.guardians.thabo.name'), role: t('team.guardians.thabo.role'), origin: t('team.guardians.thabo.origin'),
-    expertise: t('team.guardians.thabo.expertise'), motifName: t('team.guardians.thabo.motifName'), pattern: 'avs-pattern-adinkra-sankofa',
-    quote: t('team.guardians.thabo.quote'),
   },
 ] as const;
 
@@ -158,7 +129,6 @@ const fadeUp = {
 export function AboutContent() {
   const t = useTranslations('about');
   const PRINCIPLES = getPrinciples(t);
-  const GUARDIANS = getGuardians(t);
   const ROADMAP_PHASES = getRoadmapPhases(t);
 
   return (
@@ -390,31 +360,6 @@ export function AboutContent() {
           </div>
 
           <RoadmapTimeline phases={ROADMAP_PHASES} />
-        </div>
-      </section>
-
-      {/* ══ 8 · ÉQUIPE ════════════════════════════════════════════════════════ */}
-      <section aria-labelledby="team-title" className="bg-avs-secondary px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-14 text-center">
-            <motion.h2
-              {...fadeUp}
-              id="team-title"
-              className="font-display font-black leading-tight text-avs-accent"
-              style={{ fontSize: 'clamp(2rem,4vw,3.25rem)', letterSpacing: '-0.025em' }}
-            >
-              {t('team.title')}
-            </motion.h2>
-            <motion.p {...fadeUp} transition={{ ...fadeUp.transition, delay: 0.1 }} className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-avs-accent/55">
-              {t('team.subtitle')}
-            </motion.p>
-          </div>
-
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-            {GUARDIANS.map((g, i) => (
-              <GuardianCard key={g.name} {...g} index={i} />
-            ))}
-          </div>
         </div>
       </section>
 

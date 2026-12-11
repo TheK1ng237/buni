@@ -104,7 +104,7 @@ export const docFirstPattern = {
   content: `
 # Votre premier motif
 
-Les motifs AVS sont des classes CSS réutilisables basées sur des designs africains authentiques.
+Les motifs AVS sont des compositions CSS originales inspirées de traditions visuelles. Ils ne prétendent pas reproduire des pièces historiques.
 
 ## Utiliser un motif existant
 
@@ -116,12 +116,12 @@ Les motifs AVS sont des classes CSS réutilisables basées sur des designs afric
 
 ## Les 13 motifs disponibles
 
-1. **avs-pattern-kente-royale** — Akan (Ghana)
-2. **avs-pattern-ndop-sultan** — Bamiléké (Cameroun)
-3. **avs-pattern-bogolan-terre** — Bambara (Mali)
-4. **avs-pattern-adinkra-sankofa** — Akan (Ghana)
-5. **avs-pattern-wax-dakar** — Sénégal
-6. **avs-pattern-kuba-kasai** — Kuba (Congo)
+1. **avs-pattern-kente-royale** — aperçu géométrique AVS; identifiant historique
+2. **avs-pattern-ndop-sultan** — aperçu géométrique AVS; identifiant historique
+3. **avs-pattern-bogolan-terre** — aperçu géométrique AVS; identifiant historique
+4. **avs-pattern-adinkra-sankofa** — composition AVS; ne reproduit pas un symbole identifié
+5. **avs-pattern-wax-dakar** — composition géométrique AVS
+6. **avs-pattern-kuba-kasai** — composition géométrique AVS
 7. Et plus...
 
 ## Créer un motif personnalisé
@@ -133,7 +133,7 @@ Les motifs AVS sont des classes CSS réutilisables basées sur des designs afric
 }
 \`\`\`
 
-Chaque motif doit être documenté avec sa source culturelle primaire.
+Chaque description culturelle doit citer une source vérifiable et rester distincte de l’interprétation graphique AVS.
   `,
 };
 
@@ -247,36 +247,36 @@ Un token est une variable de design réutilisable : couleur, taille, rayon de bo
 
 export const docPatterns = {
   id: 'patterns',
-  title: 'Motifs culturels',
+  title: 'Compositions graphiques AVS',
   slug: 'patterns',
   section: 'concepts',
-  description: 'Les 13 motifs CSS africains',
+  description: 'Compositions graphiques AVS et références documentaires associées',
   content: `
-# Motifs culturels
+# Compositions graphiques AVS
 
-Les 13 motifs AVS sont des designs CSS authentiques inspirés d'arts africains traditionnels.
+Les motifs AVS sont des compositions graphiques CSS. Elles ne prétendent pas reproduire des pièces historiques; les attributions et significations culturelles doivent être associées à des références vérifiables.
 
 ## Motifs disponibles
 
-### Kente (Ghana)
-- **avs-pattern-kente-royale** — Bandes tricolores
-- **avs-pattern-kente-etoile** — Croix géométrique
+### Identifiants historiques Kente
+- **avs-pattern-kente-royale** — Bandes géométriques AVS
+- **avs-pattern-kente-etoile** — Composition étoilée AVS
 
-### Ndop (Cameroun)
-- **avs-pattern-ndop-ceremoniel** — Grille losanges
-- **avs-pattern-ndop-sultan** — Hexagones
+### Identifiants historiques Ndop
+- **avs-pattern-ndop-ceremoniel** — Grille et losanges AVS
+- **avs-pattern-ndop-sultan** — Composition hexagonale AVS
 
-### Bogolan (Mali)
-- **avs-pattern-bogolan-terre** — Géométrie binaire
-- **avs-pattern-bogolan-fanga** — Chevrons entrelacés
+### Identifiants historiques bògòlanfini
+- **avs-pattern-bogolan-terre** — Géométrie binaire AVS
+- **avs-pattern-bogolan-fanga** — Chevrons entrelacés AVS
 
-### Adinkra (Ghana)
-- **avs-pattern-adinkra-sankofa** — Radial concentrique
-- **avs-pattern-adinkra-nkyinkyin** — Croix dynamique
+### Identifiants historiques Adinkra
+- **avs-pattern-adinkra-sankofa** — Composition radiale AVS; aucun symbole n’est identifié
+- **avs-pattern-adinkra-nkyinkyin** — Composition géométrique AVS
 
 ### Autres
 - **avs-pattern-wax-dakar** — Floral géométrisé
-- **avs-pattern-kuba-kasai** — Entrelacs velours
+- **avs-pattern-kuba-kasai** — Entrelacs géométriques AVS
 - **avs-pattern-ndebele-amabhaxa** — Bandes verticales
 - **avs-pattern-berber-amazigh** — Losanges amazighs
 

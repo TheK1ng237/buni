@@ -24,13 +24,13 @@ export const PricingContent: React.FC = () => {
   const plans: PlanData[] = planKeys.map((key) => {
     const rawFeatures = t.raw(`plans.${key}.features`) as string[];
     
-    // Cultural motifs for each plan
+    // Graphic previews for each plan
     const motifConfig: Record<PlanKey, { motifName?: string; motifOrigin?: string; motifClass?: string }> = {
-      free: { motifName: 'Ndop Simple', motifOrigin: 'Bamiléké', motifClass: 'avs-pattern-ndop-ceremoniel' },
-      starter: { motifName: 'Kente Étoile', motifOrigin: 'Akan', motifClass: 'avs-pattern-kente-etoile' },
-      pro: { motifName: 'Ndop Royal', motifOrigin: 'Bamoum', motifClass: 'avs-pattern-ndop-sultan' },
-      business: { motifName: 'Kente Royale', motifOrigin: 'Ghana', motifClass: 'avs-pattern-kente-royale' },
-      enterprise: { motifName: 'Bogolan Terre', motifOrigin: 'Bambara', motifClass: 'avs-pattern-bogolan-terre' },
+      free: { motifName: 'Aperçu indigo AVS', motifOrigin: 'Palette AVS', motifClass: 'avs-pattern-ndop-ceremoniel' },
+      starter: { motifName: 'Géométrie AVS A', motifOrigin: 'Palette AVS', motifClass: 'avs-pattern-kente-etoile' },
+      pro: { motifName: 'Géométrie AVS B', motifOrigin: 'Palette AVS', motifClass: 'avs-pattern-ndop-sultan' },
+      business: { motifName: 'Bandes graphiques AVS', motifOrigin: 'Palette AVS', motifClass: 'avs-pattern-kente-royale' },
+      enterprise: { motifName: 'Texture terre AVS', motifOrigin: 'Palette AVS', motifClass: 'avs-pattern-bogolan-terre' },
     };
     
     return {

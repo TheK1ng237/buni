@@ -5,10 +5,10 @@ export function generateColorMetadata(combo: any): Metadata {
   const url = `${process.env.NEXT_PUBLIC_SITE_URL}/colors?combo=${combo.id}`;
 
   return {
-    title: `${combo.name} - ${combo.origin} | Color Picker Africain | Buni`,
+    title: `${combo.name} | Palettes AVS | Buni`,
     description: combo.description,
     openGraph: {
-      title: `${combo.name} - ${combo.origin}`,
+      title: `${combo.name} | Palettes AVS`,
       description: combo.description,
       url,
       images: [
@@ -21,11 +21,11 @@ export function generateColorMetadata(combo: any): Metadata {
       ],
       type: 'website',
       locale: 'fr_FR',
-      siteName: 'Buni - Color Picker Africain',
+      siteName: 'Buni - Palettes AVS',
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${combo.name} - ${combo.origin}`,
+      title: `${combo.name} | Palettes AVS`,
       description: combo.description,
       images: [imageUrl],
     },

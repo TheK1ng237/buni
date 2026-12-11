@@ -4,45 +4,45 @@ export const PATTERN_CATALOG = [
   {
     id: 'kente-asante',
     type: 'kente',
-    name: 'Kente Royale',
+    name: 'Kente Asante',
     cssClass: 'avs-pattern-kente-royale',
     origin: 'Ghana',
     region: 'west-africa',
     flag: 'GH',
-    symbolism: 'Royauté · Sagesse',
+    visualDescription: 'Bandes tissées · géométrie',
     colors: ['#C0573E', '#D4A017', '#1D1D1B', '#F5EBE0'],
   },
   {
     id: 'ndop-bamoum',
     type: 'ndop',
-    name: 'Ndop Sultan',
+    name: 'Ndop des Grassfields',
     cssClass: 'avs-pattern-ndop-sultan',
     origin: 'Cameroun',
     region: 'central-africa',
     flag: 'CM',
-    symbolism: 'Autorité · Ancêtres',
+    visualDescription: 'Indigo · motifs en réserve',
     colors: ['#2A4A6B', '#F5EBE0', '#8B4513', '#1D1D1B'],
   },
   {
     id: 'bogolan-malien',
     type: 'bogolan',
-    name: 'Bogolan Fanga',
+    name: 'Bogolan',
     cssClass: 'avs-pattern-bogolan-fanga',
     origin: 'Mali',
     region: 'west-africa',
     flag: 'ML',
-    symbolism: 'Force · Protection',
+    visualDescription: 'Boue · motifs au trait',
     colors: ['#8B4513', '#D4A017', '#1D1D1B', '#F5EBE0'],
   },
   {
     id: 'adinkra-akan',
     type: 'adinkra',
-    name: 'Adinkra Sankofa',
+    name: 'Aperçu Adinkra AVS',
     cssClass: 'avs-pattern-adinkra-sankofa',
-    origin: 'Ghana',
+    origin: 'À documenter',
     region: 'west-africa',
-    flag: 'GH',
-    symbolism: 'Mémoire · Retour aux sources',
+    flag: '',
+    visualDescription: 'Composition graphique AVS',
     colors: ['#1D1D1B', '#C8A96E', '#F5EBE0', '#C0573E'],
   },
   {
@@ -53,7 +53,7 @@ export const PATTERN_CATALOG = [
     origin: 'Afrique du Sud',
     region: 'south-africa',
     flag: 'ZA',
-    symbolism: 'Identité · Statut',
+    visualDescription: 'Géométrie colorée',
     colors: ['#4A6741', '#C0573E', '#D4A017', '#1D1D1B'],
   },
   {
@@ -64,7 +64,7 @@ export const PATTERN_CATALOG = [
     origin: 'Sénégal',
     region: 'west-africa',
     flag: 'SN',
-    symbolism: 'Récit populaire',
+    visualDescription: 'Imprimé textile',
     colors: ['#C0573E', '#2A4A6B', '#D4A017', '#F5EBE0'],
   },
   {
@@ -75,7 +75,7 @@ export const PATTERN_CATALOG = [
     origin: 'République démocratique du Congo',
     region: 'central-africa',
     flag: 'CD',
-    symbolism: 'Géométrie sacrée',
+    visualDescription: 'Raphia · géométrie brodée',
     colors: ['#4A6741', '#C8A96E', '#1D1D1B', '#F5EBE0'],
   },
   {
@@ -86,7 +86,7 @@ export const PATTERN_CATALOG = [
     origin: 'Afrique du Nord',
     region: 'north-africa',
     flag: 'MA',
-    symbolism: 'Géométrie ancestrale',
+    visualDescription: 'Motifs géométriques',
     colors: ['#1D1D1B', '#C0573E', '#F5EBE0', '#D4A017'],
   },
 ] as const satisfies readonly {
@@ -97,6 +97,6 @@ export const PATTERN_CATALOG = [
   origin: string;
   region: RegionType;
   flag: string;
-  symbolism: string;
+  visualDescription: string;
   colors: readonly [string, string, string, string];
 }[];

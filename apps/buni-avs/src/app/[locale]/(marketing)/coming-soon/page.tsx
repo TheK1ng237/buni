@@ -240,8 +240,9 @@ export default function BuniComingSoonPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg sm:text-xl text-[#8E9BB0] text-center max-w-2xl font-normal leading-relaxed"
         >
-          Buni dresse, numérise et structure les motifs ancestraux (Ndop, Kente, Adinkra, Bogolan)
-          en tokens de design, grilles géométriques et composants React prêts pour le développement moderne.
+          Buni propose des compositions graphiques inspirées de traditions textiles (ndop, kente,
+          bògòlanfini) et des composants prêts à intégrer. Les aperçus AVS ne prétendent pas reproduire
+          des pièces historiques; les références documentaires sont indiquées séparément.
         </motion.p>
 
         <motion.div
@@ -261,10 +262,10 @@ export default function BuniComingSoonPage() {
         >
           <div className="flex items-center justify-center gap-2 p-1.5 rounded-2xl bg-[#0F1523]/90 border border-[#C8A96E]/20 backdrop-blur-md">
             {[
-              { id: 'ndop', name: 'Ndop (Bamoum)' },
+              { id: 'ndop', name: 'Ndop (Grassfields)' },
               { id: 'kente', name: 'Kente (Akan)' },
-              { id: 'adinkra', name: 'Adinkra (Ghana)' },
-              { id: 'bogolan', name: 'Bogolan (Mali)' },
+              { id: 'adinkra', name: 'Adinkra AVS' },
+              { id: 'bogolan', name: 'Bògòlanfini (Mali)' },
             ].map((pattern) => (
               <button
                 key={pattern.id}
@@ -386,7 +387,7 @@ export default function BuniComingSoonPage() {
             </div>
             <h3 className="font-display font-bold text-lg text-[#F5EBE0] mb-1.5">Tokens Tinctoriaux</h3>
             <p className="text-xs text-[#8E9BB0] leading-relaxed">
-              Palettes dérivées des teintures traditionnelles (Indigo Bambara, Ocre Sahel, Terre Yoruba, Or Kente) documentées avec contrastes accessibles.
+              Palettes graphiques AVS conçues pour le contraste et l’accessibilité; elles ne sont pas attribuées à des teintures historiques.
             </p>
           </div>
 
@@ -396,7 +397,7 @@ export default function BuniComingSoonPage() {
             </div>
             <h3 className="font-display font-bold text-lg text-[#F5EBE0] mb-1.5">Grilles Ndop & Kente</h3>
             <p className="text-xs text-[#8E9BB0] leading-relaxed">
-              Systèmes de mise en page structurés sur la géométrie des losanges Bamiléké et le rythme des bandes tissées Akan.
+              Systèmes de mise en page utilisant des formes géométriques AVS, sans prétendre reproduire des motifs textiles précis.
             </p>
           </div>
 

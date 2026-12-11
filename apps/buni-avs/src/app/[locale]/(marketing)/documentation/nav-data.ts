@@ -141,18 +141,18 @@ export const NAV_SPACES: NavSpace[] = [
   },
   {
     slug: 'motifs', label: 'Motifs', icon: 'th-large', color: '#D4A017',
-    description: "Motifs documentés et sourcés.",
+    description: "Aperçus graphiques AVS et références documentaires.",
     pages: [
       { slug: 'intro', title: 'Introduction' },
       { slug: 'utiliser-patterns-code', title: 'Utiliser dans votre code' },
-      { slug: 'ndop-bamoum', title: 'Ndop Bamoum' },
-      { slug: 'kente-royale', title: 'Kente Royale' },
-      { slug: 'bogolan-fanga', title: 'Bogolan Fanga' },
+      { slug: 'ndop-bamoum', title: 'Ndop des Grassfields' },
+      { slug: 'kente-royale', title: 'Kente Asante-Akan' },
+      { slug: 'bogolan-fanga', title: 'Bògòlanfini' },
     ],
   },
   {
     slug: 'couleurs', label: 'Couleurs', icon: 'palette', color: '#8B4513',
-    description: 'Palettes extraites de pigments naturels africains.',
+    description: 'Palettes graphiques AVS, sans attribution culturelle non vérifiée.',
     pages: [
       { slug: 'introduction', title: 'Introduction' },
       { slug: 'color-picker', title: 'Color Picker' },

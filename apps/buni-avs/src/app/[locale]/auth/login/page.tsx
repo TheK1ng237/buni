@@ -116,16 +116,6 @@ export default function LoginPage() {
   const [errors, setErrors] = useState<FieldErrors>({});
   const [showPwd, setShowPwd] = useState(false);
   const [focused, setFocused] = useState<string | null>(null);
-  const TESTIMONIALS_MINI = [
-    {
-      pattern: 'avs-pattern-kente-royale',
-      initial: 'A',
-      text: t('testimonials.a'),
-    },
-    { pattern: 'avs-pattern-ndop-sultan', initial: 'N', text: t('testimonials.n') },
-    { pattern: 'avs-pattern-adinkra-sankofa', initial: 'F', text: t('testimonials.f') },
-  ] as const;
-
   const LoginSchema = z.object({
     email: z.string().email(t('validation.invalidEmail')),
     password: z.string().min(8, t('validation.passwordTooShort')),
@@ -286,22 +276,6 @@ export default function LoginPage() {
                 — {t('quote.author')}
               </p>
 
-              <div className="mt-8 space-y-3">
-                {TESTIMONIALS_MINI.map(({ pattern, initial, text }) => (
-                  <div key={initial} className="flex items-center gap-3">
-                    <div
-                      className={`${pattern} ring-avs-secondary/10 relative h-8 w-8 shrink-0 overflow-hidden rounded-full ring-1`}
-                    >
-                      <div className="absolute inset-0 flex items-center justify-center bg-black/25">
-                        <span className="font-display text-avs-secondary text-xs font-black drop-shadow">
-                          {initial}
-                        </span>
-                      </div>
-                    </div>
-                    <p className="text-avs-secondary/50 text-xs leading-snug">{text}</p>
-                  </div>
-                ))}
-              </div>
             </motion.div>
           </div>
         </div>

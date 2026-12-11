@@ -136,12 +136,11 @@ export default function NotFound() {
           ))}
         </div>
 
-        {/* ── Easter egg — Adinkra Sankofa ────────────────────────────────── */}
+        {/* Decorative AVS pattern preview */}
         <div className="nf-anim-5 mt-16 flex flex-col items-center gap-3">
           <div className="avs-pattern-adinkra-sankofa h-8 w-8 rounded-full opacity-40" aria-hidden />
           <p className="max-w-xs text-center text-xs italic leading-relaxed text-avs-accent/25">
-            En Adinkra, &laquo;&nbsp;Sankofa&nbsp;&raquo; enseigne qu&apos;il faut retourner
-            en arrière pour avancer.
+            Composition graphique AVS
           </p>
         </div>
       </div>

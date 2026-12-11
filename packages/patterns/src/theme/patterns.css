@@ -1,45 +1,38 @@
 /* =============================================================================
-   AVS — Motifs culturels africains en CSS
-   Version 2.0 — Géométries multicouches élaborées
+   AVS — Compositions graphiques en CSS, inspirées de traditions visuelles
+   Version 2.0 — Géométries multicouches
 
-   CATALOGUE :
-   ── Kente (Ghana / Akan)
-      .avs-pattern-kente-royale      — Bandes tricolores entrelacées, tissu royal
-      .avs-pattern-kente-etoile      — Étoile à 8 branches, géométrie sacrée
-   ── Ndop (Cameroun / Bamiléké)
-      .avs-pattern-ndop-ceremoniel   — Grille + losanges + points rituels
-      .avs-pattern-ndop-sultan       — Hexagones Sultan Njoya, réseau complexe
-   ── Bogolan (Mali / Bambara)
-      .avs-pattern-bogolan-terre     — Géométrie binaire terre/lumière
-      .avs-pattern-bogolan-fanga     — Chevrons entrelacés, énergie masculine
-   ── Adinkra (Ghana / Akan)
-      .avs-pattern-adinkra-sankofa   — Spirales mémorielles, double symétrie
-      .avs-pattern-adinkra-nkyinkyin — Cône conic rotatif, adaptabilité
-   ── Wax (Pan-africain)
-      .avs-pattern-wax-dakar         — Floral géométrisé Sénégal, fond clair
-      .avs-pattern-wax-lagos         — Cercles concentriques Yoruba
-   ── Kuba (Congo / Kasai)
-      .avs-pattern-kuba-kasai        — Entrelacs velours de raphia
-   ── Ndebele (Afrique du Sud / Zimbabwe)
-      .avs-pattern-ndebele-amabhaxa  — Peinture murale graphique, couleurs vives
-   ── Berber (Maroc / Amazigh)
-      .avs-pattern-berber-amazigh    — Tapis losanges et chevrons ancestraux
+   Les classes sont des interprétations AVS et ne prétendent pas reproduire
+   des motifs historiques précis. Les identifiants historiques sont conservés
+   pour la compatibilité.
+
+   CLASSES :
+   ── Kente (référence documentée dans sa fiche)
+      .avs-pattern-kente-royale      — Composition de bandes géométriques
+      .avs-pattern-kente-etoile      — Étoile à 8 branches
+   ── Ndop (référence documentée dans sa fiche)
+      .avs-pattern-ndop-ceremoniel   — Grille géométrique
+      .avs-pattern-ndop-sultan       — Réseau géométrique
+   ── Bògòlanfini (référence documentée dans sa fiche)
+      .avs-pattern-bogolan-terre     — Géométrie binaire
+      .avs-pattern-bogolan-fanga     — Chevrons entrelacés
+   ── Adinkra (identifiants historiques)
+      .avs-pattern-adinkra-sankofa   — Composition abstraite en spirales
+      .avs-pattern-adinkra-nkyinkyin — Composition géométrique
+   ── Wax, Kuba, Ndebele et Amazigh (identifiants historiques)
+      Les classes correspondantes sont des compositions graphiques AVS.
 
    ANCIENS MOTIFS (rétrocompatibilité) :
       .avs-pattern-wax               — Wax classique (fond clair)
       .avs-pattern-wax-bold          — Wax haute densité (fond sombre)
       .avs-pattern-ndop              — Ndop standard
-      .avs-pattern-ndop-royal        — Ndop royal (ancien)
+      .avs-pattern-ndop-royal        — identifiant CSS historique (alias)
       .avs-pattern-kente             — Kente standard
    ============================================================================= */
 
-/* ══════════════════════════════════════════════════════════════════════════════
-   KENTE (Ghana · Peuple Akan)
-   Tissu royal tissé en bandelettes de soie entrelacées.
-   Chaque combinaison de couleurs encode un message lisible par les initiés.
-   ══════════════════════════════════════════════════════════════════════════════ */
+/* Kente — composition graphique AVS, non-reproduction d'une pièce textile */
 
-/* Kente Royale — Bandes tricolores Or / Cramoisi / Vert sur fond nuit */
+/* Composition géométrique en bandes */
 .avs-pattern-kente-royale,
 .kente {
   background-color: #1a1208;
@@ -89,7 +82,7 @@
     48px 100%;
 }
 
-/* Kente Étoile — Étoile à 8 branches, géométrie sacrée */
+/* Kente Étoile — composition graphique en étoile à 8 branches */
 .avs-pattern-kente-etoile,
 .kente-etoile {
   background-color: #1a1208;
@@ -138,12 +131,11 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   NDOP (Cameroun · Sultanat Bamoum · Chefferies Bamiléké)
-   Tissu sacré réservé à la royauté. Fond indigo profond, motifs géométriques
-   en fil de raphia doré. Chaque losange et carré encode un message spirituel.
+   NDOP — composition graphique AVS inspirée de caractéristiques visuelles
+   documentées; ni pièce d'archive ni attribution de sens traditionnel.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Ndop Cérémoniel — Grille royale + losanges rituels + points sacrés */
+/* Grille géométrique AVS */
 .avs-pattern-ndop-ceremoniel,
 .ndop-ceremoniel {
   background-color: #071828;
@@ -198,7 +190,7 @@
     5px 5px;
 }
 
-/* Ndop Sultan — Réseau hexagonal Sultan Njoya, entrelacs complexes */
+/* Réseau géométrique AVS; le nom de classe est conservé pour compatibilité */
 .avs-pattern-ndop-sultan,
 .ndop {
   background-color: #060f1a;
@@ -293,7 +285,7 @@
     32px 32px;
 }
 
-/* Bogolan Fanga — Force Mandé, chevrons virils entrelacés */
+/* Bògòlanfini — chevrons graphiques AVS */
 .avs-pattern-bogolan-fanga,
 .bogolan {
   background-color: #2a1506;
@@ -334,13 +326,11 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   ADINKRA (Ghana · Akan · Gyaman)
-   Symboles philosophiques imprimés sur tissu pour les cérémonies.
-   Chaque symbole encode un proverbe — Sankofa "revenir en arrière pour avancer",
-   Nkyinkyin "l'adaptabilité".
+   ADINKRA — compositions graphiques AVS. Ces classes ne reproduisent pas
+   de glyphes Adinkra identifiés ni n'en attribuent les significations.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Adinkra Sankofa — Spirales mémorielles en double symétrie */
+/* Composition abstraite en spirales; le nom de classe est historique */
 .avs-pattern-adinkra-sankofa,
 .adinkra {
   background-color: #1a0f00;
@@ -396,7 +386,7 @@
     4px 4px;
 }
 
-/* Adinkra Nkyinkyin — Adaptabilité, cône conic rotatif */
+/* Composition géométrique AVS; le nom de classe est historique */
 .avs-pattern-adinkra-nkyinkyin {
   background-color: #0e0700;
   background-image:
@@ -678,8 +668,7 @@
 
 /* ══════════════════════════════════════════════════════════════════════════════
    BERBER / AMAZIGH (Maroc · Algérie · Afrique du Nord)
-   Tapis Berbère — tissage géométrique ancestral des femmes Amazigh.
-   Losanges, chevrons et symboles de protection.
+   Aperçu géométrique AVS; aucune provenance ou symbolique n'est attribuée.
    ══════════════════════════════════════════════════════════════════════════════ */
 
 /* Berber Amazigh — Tapis losanges et chevrons, fond brun ocre */
@@ -790,6 +779,7 @@
     12px 12px;
 }
 
+/* Alias historique conservé; l'aperçu CSS n'est pas décrit comme un motif royal. */
 .avs-pattern-ndop-royal {
   background-color: #0d2340;
   background-image:
