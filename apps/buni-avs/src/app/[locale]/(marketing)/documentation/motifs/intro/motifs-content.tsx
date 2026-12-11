@@ -17,7 +17,7 @@ export function MotifsWhy() {
 export function MotifsExplanation() {
   return (
     <>
-      <p>Des compositions graphiques AVS réalisées en CSS — sans image ni SVG. Elles s’inspirent de traditions visuelles, sans prétendre reproduire des pièces historiques.</p>
+      <p>Des compositions graphiques AVS réalisées en CSS — sans image ni SVG. Ces aperçus ne prétendent pas reproduire de pièces historiques documentées.</p>
 
       <h3>Catalogue</h3>
       <div className="my-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

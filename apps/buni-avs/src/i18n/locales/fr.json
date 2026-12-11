@@ -344,10 +344,10 @@
     "problem": {
       "label": "Le constat",
       "title": "Le patrimoine visuel",
-      "titleHighlight": "le plus riche du monde,",
-      "titleEnd": "documenté nulle part.",
-      "paragraph1": "Chaque designer qui cherche un motif africain tombe sur les mêmes bibliothèques d'images sans source, sans contexte, sans autorisation claire. Le même wax circule sans qu'on sache d'où il vient, ni qui l'a créé.",
-      "paragraph2": "Il n'existe aucune nomenclature partagée, aucune palette de référence, aucun token, aucun standard. Résultat : incohérence visuelle, appropriation involontaire, et un savoir artisanal qui s'efface génération après génération."
+      "titleHighlight": "est vaste et diversifié,",
+      "titleEnd": "et mérite d’être documenté avec soin.",
+      "paragraph1": "Des références visuelles circulent parfois sans information claire sur leur origine, leur contexte ou les droits associés. AVS vise à rendre ces éléments visibles lorsqu’ils sont documentés.",
+      "paragraph2": "AVS développe une nomenclature et des outils de conception. Les informations culturelles sont présentées avec leurs sources; lorsqu’elles manquent, elles sont signalées comme restant à documenter."
     },
     "response": {
       "label": "Notre réponse",
@@ -560,9 +560,9 @@
     "whyAfrica": {
       "label": "LE POURQUOI",
       "title": "Parce que l'Afrique mérite d'être racontée avec soin.",
-      "paragraph1": "Les aperçus graphiques AVS s’inspirent de traditions textiles sans prétendre reproduire des pièces historiques. Notre documentation distingue les sources consultées des interprétations de design, et précise les limites de ce qui est établi.",
+      "paragraph1": "Les aperçus graphiques AVS ne prétendent pas reproduire de pièces historiques. Notre documentation distingue les sources consultées des interprétations de design, et précise les limites de ce qui est établi.",
       "paragraph2": "Votre café ne finance pas simplement une fonctionnalité. Il dit à quelqu'un qui travaille à mettre l'artisanat africain sur le même pied que n'importe quel système de design mondial : continuez, cela compte.",
-      "imageAlt": "Aperçu graphique AVS inspiré de traditions textiles"
+      "imageAlt": "Aperçu graphique AVS"
     },
     "contribution": {
       "title": "Chaque contribution compte",
@@ -900,9 +900,9 @@
       },
       "etudes-culturelles": {
         "label": "Études culturelles",
-        "description": "Origine, symbolique et histoire des motifs.",
+        "description": "Sources et contexte des motifs lorsqu’ils sont documentés.",
         "pages": {
-          "wax-pan-africain": "Le wax pan-africain"
+          "wax-pan-africain": "Aperçu graphique Wax AVS"
         }
       },
       "exemples": {
@@ -1664,7 +1664,7 @@
         "space": "Couleurs",
         "title": "Créer un système de design",
         "summary": "Transformez les palettes AVS en un système de design cohérent pour votre application.",
-        "why": "Un système de design fondé sur les couleurs AVS favorise la cohérence visuelle et le respect de leur contexte culturel.",
+        "why": "Un système de design construit avec les palettes AVS facilite la cohérence visuelle et la personnalisation.",
         "choose": {
           "title": "Étape 1 : choisir une palette principale",
           "description": "Choisissez une palette graphique AVS adaptée à votre marque."

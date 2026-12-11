@@ -203,8 +203,8 @@ export const NAV_SPACES: NavSpace[] = [
   },
   {
     slug: 'etudes-culturelles', label: 'Études culturelles', icon: 'globe', color: '#2A4A6B',
-    description: 'Origine, symbolique et histoire des motifs.',
-    pages: [{ slug: 'wax-pan-africain', title: 'Le wax pan-africain' }],
+    description: 'Sources et contexte des motifs lorsqu’ils sont documentés.',
+    pages: [{ slug: 'wax-pan-africain', title: 'Aperçu graphique Wax AVS' }],
   },
   {
     slug: 'exemples', label: 'Exemples', icon: 'desktop', color: '#8B4513',

@@ -343,10 +343,10 @@
     "problem": {
       "label": "The situation",
       "title": "The richest visual heritage",
-      "titleHighlight": "in the world,",
-      "titleEnd": "documented nowhere.",
-      "paragraph1": "Every designer looking for an African pattern lands on the same libraries of images without source, without context, without clear permission. The same wax circulates without knowing where it comes from, nor who created it.",
-      "paragraph2": "There is no shared nomenclature, no reference palette, no token, no standard. Result: visual inconsistency, involuntary appropriation, and artisanal knowledge that fades generation after generation."
+      "titleHighlight": "is vast and diverse,",
+      "titleEnd": "and deserves careful documentation.",
+      "paragraph1": "Visual references sometimes circulate without clear information about their origin, context, or associated rights. AVS aims to make these details visible when they are documented.",
+      "paragraph2": "AVS develops a nomenclature and design tools. Cultural information is presented with its sources; when sources are missing, it is marked as needing further documentation."
     },
     "response": {
       "label": "Our response",
@@ -559,9 +559,9 @@
     "whyAfrica": {
       "label": "THE WHY",
       "title": "Because Africa deserves to be told with care.",
-      "paragraph1": "AVS graphic previews are inspired by textile traditions without claiming to reproduce historical objects. Our documentation distinguishes consulted sources from design interpretations and makes clear what is and is not established.",
+      "paragraph1": "AVS graphic previews do not claim to reproduce historical objects. Our documentation distinguishes consulted sources from design interpretations and makes clear what is and is not established.",
       "paragraph2": "Your coffee doesn't just fund a feature. It tells someone working to put African craft on the same stage as any global design system: keep going, this matters.",
-      "imageAlt": "AVS graphic preview inspired by textile traditions"
+      "imageAlt": "AVS graphic preview"
     },
     "contribution": {
       "title": "Every contribution matters",
@@ -941,9 +941,9 @@
       },
       "etudes-culturelles": {
         "label": "Cultural Studies",
-        "description": "Origin, symbolism and history of patterns.",
+        "description": "Sources and context for patterns where documented.",
         "pages": {
-          "wax-pan-africain": "Pan-African wax"
+          "wax-pan-africain": "AVS wax graphic preview"
         }
       },
       "exemples": {
@@ -1705,7 +1705,7 @@
         "space": "Colors",
         "title": "Create a design system",
         "summary": "Turn AVS palettes into a consistent design system for your application.",
-        "why": "A design system built around AVS colors supports visual consistency while respecting their cultural context.",
+        "why": "A design system built with AVS palettes supports visual consistency and customization.",
         "choose": {
           "title": "Step 1: choose a primary palette",
           "description": "Choose an AVS graphic palette that fits your brand."

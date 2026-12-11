@@ -1,5 +1,5 @@
 /* =============================================================================
-   AVS — Compositions graphiques en CSS, inspirées de traditions visuelles
+   AVS — Compositions graphiques en CSS, sans reproduction de pièces documentées
    Version 2.0 — Géométries multicouches
 
    Les classes sont des interprétations AVS et ne prétendent pas reproduire
@@ -23,11 +23,11 @@
       Les classes correspondantes sont des compositions graphiques AVS.
 
    ANCIENS MOTIFS (rétrocompatibilité) :
-      .avs-pattern-wax               — Wax classique (fond clair)
-      .avs-pattern-wax-bold          — Wax haute densité (fond sombre)
-      .avs-pattern-ndop              — Ndop standard
+      .avs-pattern-wax               — Composition graphique AVS (alias historique)
+      .avs-pattern-wax-bold          — Composition graphique AVS (alias historique)
+      .avs-pattern-ndop              — Composition graphique AVS (alias historique)
       .avs-pattern-ndop-royal        — identifiant CSS historique (alias)
-      .avs-pattern-kente             — Kente standard
+      .avs-pattern-kente             — Composition graphique AVS (alias historique)
    ============================================================================= */
 
 /* Kente — composition graphique AVS, non-reproduction d'une pièce textile */
@@ -429,11 +429,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   WAX (Pan-africain · Origines hollandaises réappropriées)
-   Tissu imprimé à la cire batik, réinterprété partout en Afrique subsaharienne.
+   WAX — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Wax Dakar — Floral géométrisé Sénégalais, fond ivoire */
+/* Aperçu graphique AVS — motif sur fond ivoire */
 .avs-pattern-wax-dakar,
 .wax {
   background-color: var(--avs-secondary, #f5ebe0);
@@ -492,7 +491,7 @@
     0 0;
 }
 
-/* Wax Lagos — Cercles concentriques Yoruba, fond sable */
+/* Aperçu graphique AVS — cercles concentriques sur fond sable */
 .avs-pattern-wax-lagos,
 .wax-lagos {
   background-color: #f0e0d0;
@@ -545,12 +544,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   KUBA (Congo · Royaume Kasai)
-   Tissu de velours de raphia, artisanat palatial de la cour Kuba.
-   Entrelacs géométriques d'une précision mathématique remarquable.
+   KUBA — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Kuba Kasai — Entrelacs velours de raphia sur fond nuit chaude */
+/* Aperçu graphique AVS — entrelacs sur fond sombre */
 .avs-pattern-kuba-kasai,
 .kuba {
   background-color: #1c1008;
@@ -611,12 +608,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   NDEBELE (Afrique du Sud · Zimbabwe)
-   Peinture murale des femmes Ndebele — géométrie graphique et couleurs
-   vives comme langage de résistance et d'identité culturelle.
+   NDEBELE — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Ndebele Amabhaxa — Peinture murale graphique, bandes de couleurs primaires */
+/* Aperçu graphique AVS — bandes de couleurs */
 .avs-pattern-ndebele-amabhaxa,
 .ndebele {
   background-color: var(--avs-secondary, #f5ebe0);
@@ -667,11 +662,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   BERBER / AMAZIGH (Maroc · Algérie · Afrique du Nord)
-   Aperçu géométrique AVS; aucune provenance ou symbolique n'est attribuée.
+   AMAZIGH — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Berber Amazigh — Tapis losanges et chevrons, fond brun ocre */
+/* Aperçu graphique AVS — losanges et chevrons sur fond brun ocre */
 .avs-pattern-berber-amazigh,
 .berber {
   background-color: #2a1506;
