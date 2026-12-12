@@ -234,12 +234,11 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   BOGOLAN (Mali · Bambara · Mandé)
-   Tissu de boue fermentée et feuilles d'arbre. Géométrie binaire
-   terre sombre / lumière ivoire. Chaque motif raconte une histoire clanique.
+   BÒGÒLANFINI — aperçu CSS AVS; les informations culturelles sont documentées
+   dans la fiche associée, sans attribution générale aux formes CSS.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Bogolan Terre — Géométrie binaire terreuse, fond sombre chaud */
+/* Aperçu graphique AVS — géométrie binaire sur fond sombre */
 .avs-pattern-bogolan-terre,
 .bogolan-terre {
   background-color: #3d1f0a;

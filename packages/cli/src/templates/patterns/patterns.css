@@ -21,11 +21,11 @@
       Les classes correspondantes sont des compositions géométriques AVS.
 
    ANCIENS MOTIFS (rétrocompatibilité) :
-      .avs-pattern-wax               — Wax classique (fond clair)
-      .avs-pattern-wax-bold          — Wax haute densité (fond sombre)
-      .avs-pattern-ndop              — Ndop standard
+      .avs-pattern-wax               — Composition graphique AVS (alias historique)
+      .avs-pattern-wax-bold          — Composition graphique AVS (alias historique)
+      .avs-pattern-ndop              — Composition graphique AVS (alias historique)
       .avs-pattern-ndop-royal        — identifiant CSS ancien
-      .avs-pattern-kente             — Kente standard
+      .avs-pattern-kente             — Composition graphique AVS (alias historique)
    ============================================================================= */
 
 /* Composition géométrique AVS; l’identifiant de classe est historique */
@@ -225,12 +225,11 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   BOGOLAN (Mali · Bambara · Mandé)
-   Tissu de boue fermentée et feuilles d'arbre. Géométrie binaire
-   terre sombre / lumière ivoire. Chaque motif raconte une histoire clanique.
+   BÒGÒLANFINI — aperçu CSS AVS; les informations culturelles sont documentées
+   dans la fiche associée, sans attribution générale aux formes CSS.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Bogolan Terre — Géométrie binaire terreuse, fond sombre chaud */
+/* Aperçu graphique AVS — géométrie binaire sur fond sombre */
 .avs-pattern-bogolan-terre {
   background-color: #3d1f0a;
   background-image:
@@ -417,11 +416,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   WAX (Pan-africain · Origines hollandaises réappropriées)
-   Tissu imprimé à la cire batik, réinterprété partout en Afrique subsaharienne.
+   WAX — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Wax Dakar — Floral géométrisé Sénégalais, fond ivoire */
+/* Aperçu graphique AVS — motif sur fond ivoire */
 .avs-pattern-wax-dakar {
   background-color: var(--avs-secondary, #f5ebe0);
   background-image:
@@ -479,7 +477,7 @@
     0 0;
 }
 
-/* Wax Lagos — Cercles concentriques Yoruba, fond sable */
+/* Aperçu graphique AVS — cercles concentriques sur fond sable */
 .avs-pattern-wax-lagos {
   background-color: #f0e0d0;
   background-image:
@@ -531,12 +529,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   KUBA (Congo · Royaume Kasai)
-   Tissu de velours de raphia, artisanat palatial de la cour Kuba.
-   Entrelacs géométriques d'une précision mathématique remarquable.
+   KUBA — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Kuba Kasai — Entrelacs velours de raphia sur fond nuit chaude */
+/* Aperçu graphique AVS — entrelacs sur fond sombre */
 .avs-pattern-kuba-kasai {
   background-color: #1c1008;
   background-image:
@@ -596,12 +592,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   NDEBELE (Afrique du Sud · Zimbabwe)
-   Peinture murale des femmes Ndebele — géométrie graphique et couleurs
-   vives comme langage de résistance et d'identité culturelle.
+   NDEBELE — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Ndebele Amabhaxa — Peinture murale graphique, bandes de couleurs primaires */
+/* Aperçu graphique AVS — bandes de couleurs */
 .avs-pattern-ndebele-amabhaxa {
   background-color: var(--avs-secondary, #f5ebe0);
   background-image:
@@ -651,12 +645,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
-   BERBER / AMAZIGH (Maroc · Algérie · Afrique du Nord)
-   Tapis Berbère — tissage géométrique ancestral des femmes Amazigh.
-   Aperçu géométrique AVS sans symbolique attribuée.
+   AMAZIGH — aperçu graphique AVS; attribution culturelle à documenter.
    ══════════════════════════════════════════════════════════════════════════════ */
 
-/* Berber Amazigh — Tapis losanges et chevrons, fond brun ocre */
+/* Aperçu graphique AVS — losanges et chevrons sur fond brun ocre */
 .avs-pattern-berber-amazigh {
   background-color: #2a1506;
   background-image:

@@ -240,8 +240,8 @@ export default function BuniComingSoonPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg sm:text-xl text-[#8E9BB0] text-center max-w-2xl font-normal leading-relaxed"
         >
-          Buni propose des compositions graphiques inspirées de traditions textiles (ndop, kente,
-          bògòlanfini) et des composants prêts à intégrer. Les aperçus AVS ne prétendent pas reproduire
+          Buni propose des compositions graphiques AVS et des composants prêts à intégrer. Les aperçus
+          AVS ne prétendent pas reproduire
           des pièces historiques; les références documentaires sont indiquées séparément.
         </motion.p>
 

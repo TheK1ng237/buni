@@ -195,12 +195,12 @@ Un token est une variable de design réutilisable : couleur, taille, rayon de bo
 
 ### Couleurs
 
-| Couleur | Valeur | Origine |
+| Couleur | Valeur | Palette |
 |---------|--------|---------|
-| Primary | #C0573E | Terre brûlée (poterie Yoruba) |
-| Secondary | #F5EBE0 | Lin naturel (tissu Fulani) |
-| Accent | #1D1D1B | Obsidienne (basalte Kenya) |
-| Kente | #D4A017 | Or kente (fil soie Asante) |
+| Primary | #C0573E | Palette AVS |
+| Secondary | #F5EBE0 | Palette AVS |
+| Accent | #1D1D1B | Palette AVS |
+| Kente | #D4A017 | Palette AVS |
 
 ### Typographie
 

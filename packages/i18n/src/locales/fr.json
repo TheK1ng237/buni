@@ -314,10 +314,10 @@
     "problem": {
       "label": "Le constat",
       "title": "Le patrimoine visuel",
-      "titleHighlight": "le plus riche du monde,",
-      "titleEnd": "documenté nulle part.",
-      "paragraph1": "Chaque designer qui cherche un motif africain tombe sur les mêmes bibliothèques d'images sans source, sans contexte, sans autorisation claire. Le même wax circule sans qu'on sache d'où il vient, ni qui l'a créé.",
-      "paragraph2": "Il n'existe aucune nomenclature partagée, aucune palette de référence, aucun token, aucun standard. Résultat : incohérence visuelle, appropriation involontaire, et un savoir artisanal qui s'efface génération après génération."
+      "titleHighlight": "est vaste et diversifié,",
+      "titleEnd": "et mérite d’être documenté avec soin.",
+      "paragraph1": "Des références visuelles circulent parfois sans information claire sur leur origine, leur contexte ou les droits associés. AVS vise à rendre ces éléments visibles lorsqu’ils sont documentés.",
+      "paragraph2": "AVS développe une nomenclature et des outils de conception. Les informations culturelles sont présentées avec leurs sources; lorsqu’elles manquent, elles sont signalées comme restant à documenter."
     },
     "response": {
       "label": "Notre réponse",

@@ -2,18 +2,18 @@
 
 @theme {
   /* ═══════════════════════════════════════════════════════════════ */
-  /* Couleurs Buni — Design System Africain                          */
+  /* Couleurs Buni — Palette graphique AVS                          */
   /* ═══════════════════════════════════════════════════════════════ */
 
   /* Couleurs principales du design system */
-  --color-avs-primary: #C0573E;      /* Terre brûlée (poterie Yoruba) */
-  --color-avs-secondary: #F5EBE0;    /* Lin naturel (tissu Fulani) */
-  --color-avs-accent: #1D1D1B;       /* Obsidienne (basalte Kenya) */
-  --color-avs-kente: #D4A017;        /* Or kente (soie Asante) */
-  --color-avs-ndop: #4A6741;         /* Vert Bamiléké (indigo) */
-  --color-avs-indigo: #2A4A6B;       /* Bleu bogolan (Bambara) */
-  --color-avs-earth: #8B4513;        /* Ocre savane (Sahel) */
-  --color-avs-raffia: #C8A96E;       /* Raphia naturel (palmier) */
+  --color-avs-primary: #C0573E;      /* Terre cuite AVS */
+  --color-avs-secondary: #F5EBE0;    /* Ivoire AVS */
+  --color-avs-accent: #1D1D1B;       /* Noir AVS */
+  --color-avs-kente: #D4A017;        /* Or AVS */
+  --color-avs-ndop: #4A6741;         /* Vert AVS */
+  --color-avs-indigo: #2A4A6B;       /* Bleu AVS */
+  --color-avs-earth: #8B4513;        /* Brun terre AVS */
+  --color-avs-raffia: #C8A96E;       /* Beige doré AVS */
 
   /* Palette clair/sombre */
   --color-light-bg: #FFFFFF;

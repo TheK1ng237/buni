@@ -15,14 +15,14 @@ export function ReferenceWhy() {
 export function ReferenceExplanation() {
   const { copied, copy } = useCopy();
   const palette = [
-    { name: 'avs-primary', hex: '#C0573E', label: 'Terre brûlée', origin: 'Poterie Yoruba', dark: false },
-    { name: 'avs-secondary', hex: '#F5EBE0', label: 'Lin naturel', origin: 'Tissu Fulani', dark: false },
-    { name: 'avs-accent', hex: '#1D1D1B', label: 'Obsidienne', origin: 'Basalte Kenya', dark: true },
+    { name: 'avs-primary', hex: '#C0573E', label: 'Terre cuite AVS', origin: 'Palette AVS', dark: false },
+    { name: 'avs-secondary', hex: '#F5EBE0', label: 'Ivoire AVS', origin: 'Palette AVS', dark: false },
+    { name: 'avs-accent', hex: '#1D1D1B', label: 'Noir AVS', origin: 'Palette AVS', dark: true },
     { name: 'avs-kente', hex: '#D4A017', label: 'Accent AVS', origin: 'Palette AVS', dark: false },
     { name: 'avs-ndop', hex: '#4A6741', label: 'Vert AVS', origin: 'Palette AVS', dark: true },
     { name: 'avs-indigo', hex: '#2A4A6B', label: 'Indigo AVS', origin: 'Palette AVS', dark: true },
-    { name: 'avs-earth', hex: '#8B4513', label: 'Ocre savane', origin: 'Argile du Sahel', dark: true },
-    { name: 'avs-raffia', hex: '#C8A96E', label: 'Raphia naturel', origin: 'Fibre de palmier', dark: false },
+    { name: 'avs-earth', hex: '#8B4513', label: 'Brun terre AVS', origin: 'Palette AVS', dark: true },
+    { name: 'avs-raffia', hex: '#C8A96E', label: 'Beige doré AVS', origin: 'Palette AVS', dark: false },
   ];
 
   return (

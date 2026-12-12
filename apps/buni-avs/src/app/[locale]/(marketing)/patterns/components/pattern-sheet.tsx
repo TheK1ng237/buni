@@ -212,7 +212,15 @@ export function PatternSheet({ pattern }: { pattern: any }) {
         {/* Meta chips */}
         <div className="mb-6 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-2.5">
           <MetaChip icon="pi-users" label="Peuple" value={pattern.origin.people} />
-          <MetaChip icon="pi-map-marker" label="Région" value={pattern.origin.region} />
+          <MetaChip
+            icon="pi-map-marker"
+            label="Région"
+            value={
+              pattern.origin.country === 'À documenter' || pattern.origin.country === 'À vérifier'
+                ? 'À documenter'
+                : pattern.origin.region
+            }
+          />
           <MetaChip
             icon="pi-map-marker"
             label="Pays"
