@@ -17,17 +17,17 @@ export function MotifsWhy() {
 export function MotifsExplanation() {
   return (
     <>
-      <p>Des motifs africains générés entièrement en CSS — sans image, sans SVG. Utilisation instantanée via <code>className</code> direct.</p>
+      <p>Des compositions graphiques AVS réalisées en CSS — sans image ni SVG. Ces aperçus ne prétendent pas reproduire de pièces historiques documentées.</p>
 
       <h3>Catalogue</h3>
       <div className="my-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {[
-          { cls: 'avs-pattern-kente-royale', short: 'kente', label: 'Kente', origin: 'Akan, Ghana', desc: 'Bandelettes entrelacées' },
-          { cls: 'avs-pattern-ndop-sultan', short: 'ndop', label: 'Ndop', origin: 'Bamoum, Cameroun', desc: 'Grille et cercles rituels' },
-          { cls: 'avs-pattern-bogolan-fanga', short: 'bogolan', label: 'Bogolan', origin: 'Bambara, Mali', desc: 'Teintures à la boue' },
-          { cls: 'avs-pattern-wax-dakar', short: 'wax', label: 'Wax', origin: 'Pan-africain', desc: 'Losanges et points' },
-          { cls: 'avs-pattern-adinkra-sankofa', short: 'adinkra', label: 'Adinkra', origin: 'Asante, Ghana', desc: 'Symboles philosophiques' },
-          { cls: 'avs-pattern-kuba-kasai', short: 'kuba', label: 'Kuba', origin: 'Kasaï, Congo', desc: 'Géométrie entrelacée' },
+          { cls: 'avs-pattern-kente-royale', short: 'kente', label: 'Kente', origin: 'Voir la fiche documentaire AVS', desc: 'Composition graphique AVS' },
+          { cls: 'avs-pattern-ndop-sultan', short: 'ndop', label: 'Ndop', origin: 'Voir la fiche documentaire AVS', desc: 'Composition graphique AVS' },
+          { cls: 'avs-pattern-bogolan-fanga', short: 'bogolan', label: 'Bògòlanfini', origin: 'Voir la fiche documentaire AVS', desc: 'Composition graphique AVS' },
+          { cls: 'avs-pattern-wax-dakar', short: 'wax', label: 'Wax', origin: 'Attribution à documenter', desc: 'Composition graphique AVS' },
+          { cls: 'avs-pattern-adinkra-sankofa', short: 'adinkra', label: 'Adinkra', origin: 'Attribution à documenter', desc: 'Composition graphique AVS' },
+          { cls: 'avs-pattern-kuba-kasai', short: 'kuba', label: 'Kuba', origin: 'Attribution à documenter', desc: 'Composition graphique AVS' },
         ].map(({ cls, short, label, origin, desc }) => (
           <div key={cls} className="overflow-hidden rounded-xl transition-all duration-300 hover:-translate-y-1" style={{ border: '1px solid var(--doc-border, rgba(29,29,27,0.09))', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
             <div className={`${cls} h-20`} />

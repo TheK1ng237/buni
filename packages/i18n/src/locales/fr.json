@@ -149,21 +149,6 @@
         "desc": "Téléchargez les tokens de couleurs, typographie et spacing pour vos outils"
       }
     },
-    "testimonials": {
-      "label": "Ils utilisent AVS",
-      "ama": {
-        "quote": "AVS est la référence que j'attendais depuis 10 ans. Chaque pixel est documenté avec sa source culturelle.",
-        "role": "Tisserande Kente · Kumasi"
-      },
-      "njoya": {
-        "quote": "Le Ndop de mon sultanat enfin standardisé. AVS préserve ce que le temps risquait d'effacer.",
-        "role": "Tisserand Ndop · Foumban"
-      },
-      "amara": {
-        "quote": "En tant que designer, c'est ma première source. Des tokens prêts pour Figma en deux clics.",
-        "role": "Directeur Design · Dakar"
-      }
-    },
     "cta": {
       "title1": "Construisons",
       "title2": "le standard",
@@ -174,11 +159,6 @@
     }
   },
   "login": {
-    "testimonials": {
-      "a": "Premier outil de référence africain.",
-      "n": "Indispensable pour chaque créateur.",
-      "f": "Le standard que l'on attendait."
-    },
     "quote": {
       "line1": "L'identité d'un peuple",
       "line2": "se lit dans ses motifs.",
@@ -334,10 +314,10 @@
     "problem": {
       "label": "Le constat",
       "title": "Le patrimoine visuel",
-      "titleHighlight": "le plus riche du monde,",
-      "titleEnd": "documenté nulle part.",
-      "paragraph1": "Chaque designer qui cherche un motif africain tombe sur les mêmes bibliothèques d'images sans source, sans contexte, sans autorisation claire. Le même wax circule sans qu'on sache d'où il vient, ni qui l'a créé.",
-      "paragraph2": "Il n'existe aucune nomenclature partagée, aucune palette de référence, aucun token, aucun standard. Résultat : incohérence visuelle, appropriation involontaire, et un savoir artisanal qui s'efface génération après génération."
+      "titleHighlight": "est vaste et diversifié,",
+      "titleEnd": "et mérite d’être documenté avec soin.",
+      "paragraph1": "Des références visuelles circulent parfois sans information claire sur leur origine, leur contexte ou les droits associés. AVS vise à rendre ces éléments visibles lorsqu’ils sont documentés.",
+      "paragraph2": "AVS développe une nomenclature et des outils de conception. Les informations culturelles sont présentées avec leurs sources; lorsqu’elles manquent, elles sont signalées comme restant à documenter."
     },
     "response": {
       "label": "Notre réponse",
@@ -484,53 +464,6 @@
             "Modèle de financement pérenne",
             "Certification officielle « AVS Verified »"
           ]
-        }
-      }
-    },
-    "team": {
-      "label": "Les gardiens du patrimoine",
-      "title": "Des visages derrière le standard",
-      "subtitle": "Une équipe distribuée à travers le continent, unie par la même conviction.",
-      "guardians": {
-        "amara": {
-          "name": "Dr. Amara Diop",
-          "role": "Fondateur & Directeur Ethnographique",
-          "origin": "🇸🇳 Dakar",
-          "expertise": "Textiles ouest-africains",
-          "motifName": "Wax Dakar",
-          "quote": "Un motif sans sa source n'est plus qu'un décor. Notre travail commence toujours par le nom du village."
-        },
-        "ngozi": {
-          "name": "Ngozi Okonkwo",
-          "role": "Directrice Design & Standard",
-          "origin": "🇳🇬 Lagos",
-          "expertise": "Systèmes de design",
-          "motifName": "Kente Royale",
-          "quote": "Un standard n'est utile que si les designers l'adoptent sans y penser. C'est là notre exigence."
-        },
-        "jeanPaul": {
-          "name": "Jean-Paul Kamdem",
-          "role": "Lead Ingénierie & Archivage",
-          "origin": "🇨🇲 Yaoundé",
-          "expertise": "Architecture & données",
-          "motifName": "Ndop Sultan",
-          "quote": "Chaque token qu'on publie doit pouvoir être audité dans vingt ans. On construit pour durer."
-        },
-        "aicha": {
-          "name": "Aïcha Ben Salah",
-          "role": "Recherche Afrique du Nord",
-          "origin": "🇹🇳 Tunis",
-          "expertise": "Iconographie berbère",
-          "motifName": "Bogolan Fanga",
-          "quote": "L'Afrique du Nord est souvent absente des récits visuels du continent. Nous corrigeons ça, motif après motif."
-        },
-        "thabo": {
-          "name": "Thabo Mokoena",
-          "role": "Communauté & Partenariats Artisans",
-          "origin": "🇿🇦 Jo'burg",
-          "expertise": "Relations artisans",
-          "motifName": "Adinkra Sankofa",
-          "quote": "Sankofa : revenir chercher ce qu'on a laissé derrière. C'est littéralement notre mission."
         }
       }
     },

@@ -212,7 +212,15 @@ export function PatternSheet({ pattern }: { pattern: any }) {
         {/* Meta chips */}
         <div className="mb-6 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-2.5">
           <MetaChip icon="pi-users" label="Peuple" value={pattern.origin.people} />
-          <MetaChip icon="pi-map-marker" label="Région" value={pattern.origin.region} />
+          <MetaChip
+            icon="pi-map-marker"
+            label="Région"
+            value={
+              pattern.origin.country === 'À documenter' || pattern.origin.country === 'À vérifier'
+                ? 'À documenter'
+                : pattern.origin.region
+            }
+          />
           <MetaChip
             icon="pi-map-marker"
             label="Pays"
@@ -423,7 +431,13 @@ export function PatternSheet({ pattern }: { pattern: any }) {
                     <span className="text-avs-primary mt-0.5 shrink-0 font-mono text-[10px] font-black">
                       [{i + 1}]
                     </span>
-                    <p className="text-avs-accent/70 text-sm leading-relaxed">{s}</p>
+                    <p className="text-avs-accent/70 text-sm leading-relaxed">
+                      {/^https?:\/\//i.test(s) ? (
+                        <a href={s} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-avs-primary">
+                          {s}
+                        </a>
+                      ) : s}
+                    </p>
                   </div>
                 ))}
               </div>

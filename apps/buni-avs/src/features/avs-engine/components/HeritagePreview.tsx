@@ -16,44 +16,24 @@ interface CulturalVisual {
   id:          string;
   title:       string;
   origin:      string;
-  kingdom?:    string;
+  context?:    string;
   description: string;
   patternCSS:  string;
   palette:     string[];
   significance:string;
 }
 
-// ── Données démo — Patrimoine Camerounais ─────────────────────────────────────
+// ── Exemple documenté — ndop ──────────────────────────────────────────────────
 const CAMEROON_HERITAGE: CulturalVisual[] = [
   {
     id:          'ndop-bamoum',
-    title:       'Ndop Royal Bamoum',
-    origin:      'Foumban, Cameroun',
-    kingdom:     'Sultanat Bamoum',
-    description: 'Tissu sacré tissé pour les cérémonies royales du Sultanat Bamoum. Chaque motif géométrique encode un message spirituel transmis de génération en génération.',
+    title:       'Ndop des Grassfields',
+    origin:      'Grassfields, Cameroun',
+    context:     'Bamiléké et Bamum selon les pièces documentées',
+    description: 'Le Textile Museum of Canada documente une pièce de coton tissée en bandes, assemblée puis teinte à l’indigo par réserve cousue. Cet aperçu AVS n’est pas une reproduction de la pièce.',
     patternCSS:  'avs-pattern-ndop-royal',
     palette:     ['#0D2340', '#C8A96E', '#F5EBE0', '#D4A017'],
-    significance:'Royauté · Spiritualité · Transmission',
-  },
-  {
-    id:          'kaba-ngondo',
-    title:       'Kaba Ngondo Sawa',
-    origin:      'Douala, Cameroun',
-    kingdom:     'Peuple Sawa',
-    description: 'Vêtement festif des peuples côtiers Sawa, porté lors du festival Ngondo. Les motifs bleus représentent les eaux sacrées du Wouri.',
-    patternCSS:  'avs-pattern-ndop',
-    palette:     ['#1E3A5F', '#F5EBE0', '#C0573E', '#4A6741'],
-    significance:'Eau · Ancêtres · Communauté',
-  },
-  {
-    id:          'raphia-bamileke',
-    title:       'Raphia Bamiléké',
-    origin:      'Bafoussam, Cameroun',
-    kingdom:     'Chefferies Bamiléké',
-    description: 'Tissu de raphia tressé à la main dans les chefferies des Hautes Terres. Symbole de richesse et de fierté culturelle des Grassfields.',
-    patternCSS:  'avs-pattern-wax',
-    palette:     ['#F5EBE0', '#C0573E', '#1D1D1B', '#C8A96E'],
-    significance:'Fertilité · Richesse · Artisanat',
+    significance:'Interprétation graphique AVS; aucun sens traditionnel attribué.',
   },
 ];
 
@@ -123,9 +103,9 @@ function HeritageCard({ visual, index, onPreview }: {
         <h3 className="font-display text-lg font-bold text-avs-accent leading-tight">
           {visual.title}
         </h3>
-        {visual.kingdom && (
+        {visual.context && (
           <p className="mt-0.5 text-xs font-medium text-avs-primary uppercase tracking-wider">
-            {visual.kingdom}
+            {visual.context}
           </p>
         )}
         <p className="mt-2 text-sm text-avs-accent/60 line-clamp-2 leading-relaxed">
@@ -199,14 +179,13 @@ export function HeritagePreview(): React.JSX.Element {
           className="mb-12 text-center"
         >
           <span className="inline-block rounded-avs bg-avs-primary/12 px-3 py-1 text-xs font-bold uppercase tracking-widest text-avs-primary mb-4">
-            Patrimoine Camerounais
+            Référence textile
           </span>
           <h2 id="heritage-title" className="font-display text-4xl font-bold text-avs-accent">
-            Tisser l&apos;<span className="text-avs-primary">Histoire</span>
+            Ndop : source et <span className="text-avs-primary">interprétation AVS</span>
           </h2>
           <p className="mx-auto mt-4 max-w-lg text-avs-accent/60 leading-relaxed">
-            Motifs ancestraux du Cameroun — du Sultanat Bamoum aux Grassfields Bamiléké,
-            chaque tissu est un livre ouvert.
+            La notice du Textile Museum of Canada documente des usages bamileke et bamum du ndop; les aperçus graphiques AVS restent distincts des pièces historiques.
           </p>
         </motion.div>
 
@@ -259,9 +238,9 @@ export function HeritagePreview(): React.JSX.Element {
                         <Dialog.Title className="font-display text-2xl font-bold text-avs-accent">
                           {selected.title}
                         </Dialog.Title>
-                        {selected.kingdom && (
+                        {selected.context && (
                           <p className="text-xs font-semibold uppercase tracking-widest text-avs-primary mt-0.5">
-                            {selected.kingdom}
+                            {selected.context}
                           </p>
                         )}
                       </div>

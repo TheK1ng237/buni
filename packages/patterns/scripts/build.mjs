@@ -374,7 +374,7 @@ const svgUrl = SVG_PATTERN_REGISTRY['ndop-bamoum'];
 |---------|-------|------------|--------|
 | **Kente** | \`.kente\` | \`.kente-etoile\` | Ghana / Akan |
 | **Ndop** | \`.ndop\` | \`.ndop-ceremoniel\` | Cameroon / Bamoum |
-| **Bogolan** | \`.bogolan\` | \`.bogolan-terre\` | Mali / Bambara |
+| **Bògòlanfini** | \`.bogolan\` | \`.bogolan-terre\` | Mali / Bamana (Met no. 312395) |
 | **Adinkra** | \`.adinkra\` | — | Ghana / Akan |
 | **Wax** | \`.wax\` | \`.wax-lagos\` | Pan-African |
 | **Kuba** | \`.kuba\` | — | DRC / Kasai |

@@ -47,8 +47,8 @@ export function IntroductionExplanation() {
 
       <div className="my-6 grid gap-3 sm:grid-cols-2">
         {[
-          { icon: 'pi-palette', title: 'Couleurs africaines', desc: 'Palette extraite de pigments naturels (terre rouge, or kente, indigo bogolan).' },
-          { icon: 'pi-image', title: 'Motifs SVG & CSS', desc: 'Motifs traditionnels (kente, ndop, adinkra) prêts à l\'emploi.' },
+          { icon: 'pi-palette', title: 'Palette AVS', desc: 'Couleurs de l’interface et des aperçus graphiques AVS, sans attribution symbolique traditionnelle.' },
+          { icon: 'pi-image', title: 'Aperçus SVG & CSS', desc: 'Compositions graphiques AVS inspirées de traditions visuelles; elles ne prétendent pas reproduire des motifs d’archives.' },
           { icon: 'pi-cube', title: 'Composants UI', desc: 'Boutons, cartes, formulaires avec design africain moderne.' },
           { icon: 'pi-bolt', title: 'Installation 30s', desc: 'Une seule commande pour tout configurer automatiquement.' },
         ].map(({ icon, title, desc }) => (

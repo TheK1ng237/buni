@@ -188,24 +188,6 @@ export default function HomePage() {
     },
   ] as const;
 
-  const TESTIMONIALS = [
-    {
-      css: 'avs-pattern-kente-royale',
-      quote: t('testimonials.ama.quote'),
-      name: 'Ama Asantewaa', flag: '🇬🇭', role: t('testimonials.ama.role'),
-    },
-    {
-      css: 'avs-pattern-adinkra-sankofa',
-      quote: t('testimonials.njoya.quote'),
-      name: 'Njoya Hamidou', flag: '🇨🇲', role: t('testimonials.njoya.role'),
-    },
-    {
-      css: 'avs-pattern-wax-dakar',
-      quote: t('testimonials.amara.quote'),
-      name: 'Dr. Amara Diop', flag: '🇸🇳', role: t('testimonials.amara.role'),
-    },
-  ] as const;
-
   const COMMUNITY_AVATARS = [
     'avs-pattern-kente-royale',
     'avs-pattern-ndop-sultan',
@@ -536,52 +518,6 @@ export default function HomePage() {
                     </div>
                   </div>
                 </motion.div>
-              ))}
-            </motion.div>
-          </div>
-        </section>
-
-        {/* ══ § 7 — TESTIMONIALS ══════════════════════════════════════════ */}
-        <section aria-labelledby="testimonials-title" className="px-6 py-24 lg:px-8 bg-avs-secondary-dark">
-          <div className="mx-auto max-w-6xl">
-            <SectionLabel label={t('testimonials.label')} headingId="testimonials-title" />
-            <motion.div
-              initial="initial"
-              whileInView="animate"
-              viewport={{ once: true }}
-              variants={stagger}
-              className="grid gap-5 md:grid-cols-3"
-            >
-              {TESTIMONIALS.map(({ css, quote, name, flag, role }) => (
-                <motion.figure
-                  key={name}
-                  variants={itemFade}
-                  className="group flex flex-col gap-5 rounded-2xl p-7 backdrop-blur-sm transition-all duration-300 bg-avs-accent/3 border border-avs-accent/8 hover:bg-avs-secondary/70 hover:border-avs-primary/22"
-                >
-                  <span
-                    className="font-display text-5xl leading-[.8] select-none text-avs-primary"
-                    style={{ fontFamily: 'Georgia,serif' }}
-                    aria-hidden
-                  >
-                    &quot;
-                  </span>
-                  <blockquote className="-mt-3 flex-1 text-sm leading-[1.8] text-avs-accent/72">
-                    {quote}
-                  </blockquote>
-                  <figcaption className="flex items-center gap-3">
-                    <div className={`${css} relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-avs-accent/14`}>
-                      <div className="absolute inset-0 flex items-center justify-center bg-black/20">
-                        <span className="font-display text-sm font-black text-avs-secondary drop-shadow">
-                          {name.charAt(0)}
-                        </span>
-                      </div>
-                    </div>
-                    <div>
-                      <p className="text-xs font-semibold text-avs-accent">{flag} {name}</p>
-                      <p className="text-[10px] text-avs-accent/45">{role}</p>
-                    </div>
-                  </figcaption>
-                </motion.figure>
               ))}
             </motion.div>
           </div>

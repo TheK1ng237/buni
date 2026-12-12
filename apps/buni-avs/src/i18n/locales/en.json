@@ -154,21 +154,6 @@
         "desc": "Download color, typography and spacing tokens for your tools"
       }
     },
-    "testimonials": {
-      "label": "They use AVS",
-      "ama": {
-        "quote": "AVS is the reference I've been waiting for for 10 years. Every pixel is documented with its cultural source.",
-        "role": "Kente Weaver · Kumasi"
-      },
-      "njoya": {
-        "quote": "My sultanate's Ndop finally standardized. AVS preserves what time risked erasing.",
-        "role": "Ndop Weaver · Foumban"
-      },
-      "amara": {
-        "quote": "As a designer, it's my first source. Tokens ready for Figma in two clicks.",
-        "role": "Design Director · Dakar"
-      }
-    },
     "cta": {
       "title1": "Let's build",
       "title2": "the standard",
@@ -179,11 +164,6 @@
     }
   },
   "login": {
-    "testimonials": {
-      "a": "First African reference tool.",
-      "n": "Essential for every creator.",
-      "f": "The standard we've been waiting for."
-    },
     "quote": {
       "line1": "The identity of a people",
       "line2": "is read in their patterns.",
@@ -362,11 +342,11 @@
     },
     "problem": {
       "label": "The situation",
-      "title": "The richest visual heritage",
-      "titleHighlight": "in the world,",
-      "titleEnd": "documented nowhere.",
-      "paragraph1": "Every designer looking for an African pattern lands on the same libraries of images without source, without context, without clear permission. The same wax circulates without knowing where it comes from, nor who created it.",
-      "paragraph2": "There is no shared nomenclature, no reference palette, no token, no standard. Result: visual inconsistency, involuntary appropriation, and artisanal knowledge that fades generation after generation."
+      "title": "African visual heritage",
+      "titleHighlight": "is vast and diverse,",
+      "titleEnd": "and deserves careful documentation.",
+      "paragraph1": "Visual references sometimes circulate without clear information about their origin, context, or associated rights. AVS aims to make these details visible when they are documented.",
+      "paragraph2": "AVS develops a nomenclature and design tools. Cultural information is presented with its sources; when sources are missing, it is marked as needing further documentation."
     },
     "response": {
       "label": "Our response",
@@ -516,53 +496,6 @@
         }
       }
     },
-    "team": {
-      "label": "Heritage guardians",
-      "title": "Faces behind the standard",
-      "subtitle": "A distributed team across the continent, united by the same conviction.",
-      "guardians": {
-        "amara": {
-          "name": "Dr. Amara Diop",
-          "role": "Founder & Ethnographic Director",
-          "origin": "🇸🇳 Dakar",
-          "expertise": "West African textiles",
-          "motifName": "Wax Dakar",
-          "quote": "A pattern without its source is just decoration. Our work always starts with the name of the village."
-        },
-        "ngozi": {
-          "name": "Ngozi Okonkwo",
-          "role": "Design & Standard Director",
-          "origin": "🇳🇬 Lagos",
-          "expertise": "Design systems",
-          "motifName": "Kente Royale",
-          "quote": "A standard is only useful if designers adopt it without thinking. That's our requirement."
-        },
-        "jeanPaul": {
-          "name": "Jean-Paul Kamdem",
-          "role": "Lead Engineering & Archiving",
-          "origin": "🇨🇲 Yaoundé",
-          "expertise": "Architecture & data",
-          "motifName": "Ndop Sultan",
-          "quote": "Every token we publish must be auditable in twenty years. We build to last."
-        },
-        "aicha": {
-          "name": "Aïcha Ben Salah",
-          "role": "North Africa Research",
-          "origin": "🇹🇳 Tunis",
-          "expertise": "Berber iconography",
-          "motifName": "Bogolan Fanga",
-          "quote": "North Africa is often absent from the continent's visual narratives. We correct this, pattern by pattern."
-        },
-        "thabo": {
-          "name": "Thabo Mokoena",
-          "role": "Community & Artisan Partnerships",
-          "origin": "🇿🇦 Jo'burg",
-          "expertise": "Artisan relations",
-          "motifName": "Adinkra Sankofa",
-          "quote": "Sankofa: go back and fetch what you left behind. That's literally our mission."
-        }
-      }
-    },
     "vision": {
       "label": "Vision",
       "title": "In twenty years, this standard will be as obvious as Unicode is today.",
@@ -626,17 +559,13 @@
     "whyAfrica": {
       "label": "THE WHY",
       "title": "Because Africa deserves to be told with care.",
-      "paragraph1": "Behind every kente pattern rebuilt in code, every ndop motif turned into a design token, there's a choice: to treat African heritage as a living, evolving language — not a decoration borrowed for a moment. That choice takes time, research, and care that isn't always visible on the surface.",
+      "paragraph1": "AVS graphic previews do not claim to reproduce historical objects. Our documentation distinguishes consulted sources from design interpretations and makes clear what is and is not established.",
       "paragraph2": "Your coffee doesn't just fund a feature. It tells someone working to put African craft on the same stage as any global design system: keep going, this matters.",
-      "imageAlt": "Close-up of a hand-woven African textile pattern, source of inspiration for the design system"
+      "imageAlt": "AVS graphic preview"
     },
     "contribution": {
       "title": "Every contribution matters",
       "text": "Whether it's one coffee or several, every contribution helps continue building beautiful products and sharing knowledge with everyone."
-    },
-    "testimonial": {
-      "quote": "The attention to detail and commitment to quality in every project is truly inspiring. Supporting this work feels like investing in excellence itself.",
-      "author": "— A supporter"
     },
     "payment": {
       "title": "Choose Your Support Level",
@@ -933,18 +862,18 @@
       },
       "motifs": {
         "label": "Patterns",
-        "description": "1,248 documented and sourced patterns.",
+        "description": "AVS graphic previews and documentary references.",
         "pages": {
           "intro": "Introduction",
           "utiliser-patterns-code": "Use in your code",
-          "ndop-bamoum": "Ndop Bamoum",
-          "kente-royale": "Kente Royale",
-          "bogolan-fanga": "Bogolan Fanga"
+          "ndop-bamoum": "Ndop of the Grassfields",
+          "kente-royale": "Asante-Akan Kente",
+          "bogolan-fanga": "Bògòlanfini"
         }
       },
       "couleurs": {
         "label": "Colors",
-        "description": "Palettes extracted from natural African pigments.",
+        "description": "AVS graphic palettes without unverified cultural attributions.",
         "pages": {
           "introduction": "Introduction",
           "color-picker": "Color Picker",
@@ -1012,9 +941,9 @@
       },
       "etudes-culturelles": {
         "label": "Cultural Studies",
-        "description": "Origin, symbolism and history of patterns.",
+        "description": "Sources and context for patterns where documented.",
         "pages": {
-          "wax-pan-africain": "Pan-African wax"
+          "wax-pan-africain": "AVS wax graphic preview"
         }
       },
       "exemples": {
@@ -1492,41 +1421,41 @@
       "intro": {
         "metadata": {
           "title": "Patterns - AVS Documentation",
-          "description": "Catalog of African CSS patterns generated entirely in CSS."
+          "description": "Catalog of AVS graphic compositions generated in CSS."
         },
         "title": "Patterns",
-        "summary": "African patterns generated entirely in CSS — no images, no SVG. Instant use via className.",
+        "summary": "AVS graphic compositions generated in CSS. They do not reproduce historical pieces; cultural attributions are documented separately.",
         "kente": {
-          "origin": "Akan, Ghana",
-          "description": "Colorful woven strips that express prestige and identity."
+          "origin": "See the AVS documentation entry",
+          "description": "AVS CSS preview; not a reproduction of a historical piece."
         },
         "ndop": {
-          "origin": "Bamum, Cameroon",
-          "description": "A geometric pattern associated with ceremonial textiles."
+          "origin": "See the AVS documentation entry",
+          "description": "AVS CSS preview; not a reproduction of a historical piece."
         },
         "bogolan": {
-          "origin": "Bambara, Mali",
-          "description": "Patterns created with fermented mud and natural dyes."
+          "origin": "See the AVS documentation entry",
+          "description": "AVS CSS preview; not a reproduction of a historical piece."
         },
         "adinkra": {
-          "origin": "Akan, Ghana",
-          "description": "Visual symbols conveying proverbs and shared values."
+          "origin": "Attribution to be documented",
+          "description": "AVS CSS preview; origin and meanings require verification."
         },
         "wax": {
-          "origin": "West Africa",
-          "description": "Expressive textile prints with vivid colors and motifs."
+          "origin": "Attribution to be documented",
+          "description": "AVS CSS preview; origin and meanings require verification."
         },
         "kuba": {
-          "origin": "Kuba Kingdom, DRC",
-          "description": "Geometric compositions inspired by raffia textiles."
+          "origin": "Attribution to be documented",
+          "description": "AVS CSS preview; origin and meanings require verification."
         },
         "ndebele": {
-          "origin": "Southern Africa",
-          "description": "Painted geometry with crisp shapes and contrasting colors."
+          "origin": "Attribution to be documented",
+          "description": "AVS CSS preview; origin and meanings require verification."
         },
         "berber": {
-          "origin": "Amazigh, North Africa",
-          "description": "Symbolic motifs drawn from Amazigh textile traditions."
+          "origin": "Attribution to be documented",
+          "description": "AVS CSS preview; origin and meanings require verification."
         },
         "installation": {
           "title": "Installation"
@@ -1575,96 +1504,99 @@
       },
       "bogolanFanga": {
         "space": "Patterns",
-        "title": "Bogolan Fanga",
-        "summary": "A fermented-mud dye tradition rendered as a graphic pattern, with forms that carry protective meaning.",
-        "explanation": "Bogolan is cotton cloth dyed with fermented mud baths and plant decoctions. Its geometric patterns are built through resist techniques and carry meanings connected to protection and everyday life.",
-        "origin": "Bambara tradition",
-        "ethnicGroup": "Bambara",
+        "title": "Bògòlanfini",
+        "summary": "The Met documents a Bamana textile from Mali dated to the first half of the 20th century. The AVS CSS preview is a graphic interpretation, not a reproduction of that object.",
+        "explanation": "The Met record describes cotton cloth woven in strips and decorated with a resist process using plant extracts and mud.",
+        "origin": "Bamana, Mali",
+        "ethnicGroup": "Bamana",
         "country": "Mali",
-        "region": "San, Ségou",
-        "meaning": "Cotton cloth dyed with fermented mud, historically worn by hunters as spiritual protection.",
+        "region": "Specify for each documented object",
+        "meaning": "A textile process described for the Met object: cotton strips decorated by resist with plant extracts and mud.",
         "uses": {
-          "hunting": "Hunters' clothing",
-          "contemporary": "Contemporary decorative textiles",
-          "rites": "Women's rites of passage"
+          "hunting": "Do not generalize use from this single object",
+          "contemporary": "Document contemporary uses by creator and context",
+          "rites": "The Met record connects this object to periods of transition"
         },
-        "symbolism": "Brown and ochre geometric motifs represent protective symbols passed from mother to daughter during dyeing.",
-        "history": "The technique has been documented for centuries. Malian cooperatives standardized and promoted it internationally from the 1970s onward.",
+        "symbolism": "The record notes that particular motifs can depict everyday objects and, in combination, express a proverb, song, message, or historical event. Meanings depend on context; none are assigned to the AVS CSS preview.",
+        "history": "The Met object (no. 312395) is dated to the first half of the 20th century. This dates the catalogued object, not the general origin of the tradition.",
         "variants": {
           "classic": {
-            "title": "Classic Bogolan",
-            "note": "Ochre background with brown motifs"
+            "title": "AVS composition A",
+            "note": "AVS graphic variation, not a documented historical variant."
           },
           "reverse": {
-            "title": "Inverted Bogolan",
-            "note": "Brown background with light motifs"
+            "title": "AVS composition B",
+            "note": "AVS graphic variation, not a documented historical variant."
           }
         },
+        "variantNote": "These previews show AVS CSS compositions; they do not document traditional variants.",
         "toc": "Full profile",
-        "prev": "Kente Royale",
+        "prev": "Kente Asante",
         "next": "Main palette"
       },
       "kenteRoyale": {
         "space": "Patterns",
-        "title": "Kente Royale",
-        "summary": "An iconic woven textile: its strips and colors tell a story rather than serving as simple decoration.",
-        "explanation": "Kente is made from narrow strips woven separately and then joined. Its compositions and names convey proverbs, values, and social references within Akan communities.",
-        "origin": "Ashanti Kingdom",
+        "title": "Asante-Akan Kente",
+        "summary": "The Met documents a 19th-century Asante-Akan men's prestige cloth from Kumasi, made of cotton and silk. The AVS CSS preview does not reproduce this object.",
+        "explanation": "Kente is made from narrow strips woven separately and then joined. Names and meanings should be verified for each object and context.",
+        "origin": "Asante-Akan",
         "country": "Ghana",
-        "region": "Ashanti",
-        "meaning": "Interwoven strips historically worn by Ashanti royalty during state ceremonies.",
+        "region": "Kumasi (Met object)",
+        "meaning": "The Met describes object no. 85576 as a men's prestige cloth; this does not establish a universal use for all kente.",
         "uses": {
-          "ceremonial": "Ceremonial cloth",
-          "wedding": "Wedding attire",
-          "regalia": "Royal regalia",
-          "diplomacy": "Contemporary Pan-African diplomacy"
+          "ceremonial": "Establish use for each object",
+          "wedding": "Establish use for each object",
+          "regalia": "The Met describes object no. 85576 as a prestige cloth",
+          "diplomacy": "Document contemporary use separately"
         },
-        "symbolism": "Each combination of colors and geometric motifs expresses a proverb or value. Kente is read as much as it is worn.",
-        "history": "Woven by Akan artisans since the 17th century, kente gained international visibility after African independence movements in the 1950s and 1960s as a Pan-African symbol.",
+        "symbolism": "Compositions may carry meanings tied to a particular object and context. No universal meaning is assigned to the colors in the AVS CSS preview.",
+        "history": "This profile draws on Met object no. 85576, attributed to an Asante-Akan artist and dated to the 19th century; it does not present a general origin story as established fact.",
         "variants": {
-          "adweneasa": "A particularly complex motif historically associated with chiefs",
-          "oyokoman": "Colors associated with the Oyoko clan",
-          "sikaFreMogya": "“Money attracts blood”: a cautionary motif"
+          "adweneasa": "AVS composition A",
+          "oyokoman": "AVS composition B",
+          "sikaFreMogya": "AVS composition C"
         },
-        "practice": "Preserve the original colors: kente loses some of its meaning when its color code is desaturated.",
+        "variantNote": "These previews are AVS CSS compositions, not identified historical motifs.",
+        "practice": "Present this CSS class as an AVS graphic interpretation; do not assign it the name or meaning of a historical motif without an object-specific source.",
         "toc": {
           "sheet": "Full profile",
           "practices": "Best practices"
         },
-        "prev": "Ndop Bamoum",
-        "next": "Bogolan Fanga"
+        "prev": "Ndop of the Grassfields",
+        "next": "Bògòlanfini"
       },
       "ndopBamoum": {
         "space": "Patterns",
-        "title": "Ndop Bamoum",
-        "summary": "A concentric-circle motif from the Bamum Kingdom, documented and vectorized for thoughtful use in your projects.",
-        "origin": "Bamum Kingdom",
-        "ethnicGroup": "Bamum",
+        "title": "Ndop of the Grassfields",
+        "summary": "Ndop is a prestige textile of the Cameroonian Grassfields. An object documented by the Textile Museum of Canada is woven in cotton strips and dyed indigo using stitched resist.",
+        "origin": "Grassfields, Cameroon",
+        "ethnicGroup": "Bamileke and Bamum, depending on the documented object",
         "country": "Cameroon",
-        "region": "West Region, Foumban",
-        "meaning": "A grid of concentric circles associated with royal regalia and ceremonial textiles of the Bamum Kingdom.",
+        "region": "Grassfields; specify for each object",
+        "meaning": "Cotton strips are joined; raffia thread is used to stitch resist areas before indigo dyeing. The AVS CSS grid is an interpretation, not an archival motif.",
         "uses": {
-          "court": "Royal court hangings",
-          "ceremonial": "Ceremonial textiles",
-          "manuscripts": "Bamum manuscript bindings",
-          "architecture": "Architectural decoration at the Foumban Palace"
+          "court": "Prestige textile in documented objects",
+          "ceremonial": "Verify ceremonial use for each object",
+          "manuscripts": "Not established by the cited reference",
+          "architecture": "Not established by the cited reference"
         },
-        "symbolism": "Each circle represents a level of power, from the king (Mfon) to the community. Repetition evokes dynastic continuity.",
-        "history": "The motif is documented from the reign of King Njoya in the late 19th century, when the Shümom script was also codified. Court weavers transmitted it orally before written sources appeared in the 1980s.",
+        "symbolism": "Meanings must be connected to a specific motif, object, and community. No traditional meaning is assigned to AVS CSS geometry.",
+        "history": "The Textile Museum of Canada states that ndop cloth was imported from Wukari (Nigeria), where it was made by the Jukun, and used by Bamileke and Bamum communities. The record says that around 1910 King Njoya encouraged local production. Ndop is therefore not presented here as exclusively Bamum.",
         "variants": {
           "royal": {
-            "title": "Royal Ndop",
-            "note": "Associated with court textiles"
+            "title": "AVS composition A",
+            "note": "AVS graphic variation, not a documented historical variant."
           },
           "civil": {
-            "title": "Civil Ndop",
-            "note": "Simplified variant for everyday use"
+            "title": "AVS composition B",
+            "note": "AVS graphic variation, not a documented historical variant."
           },
           "funeral": {
-            "title": "Funerary Ndop",
-            "note": "Reversed circles associated with mourning rites"
+            "title": "AVS composition C",
+            "note": "AVS graphic variation, not a documented historical variant."
           }
         },
+        "variantNote": "These previews show AVS CSS compositions; they do not document traditional variants.",
         "toc": {
           "explanation": "Explanation",
           "examples": "Interactive examples",
@@ -1672,23 +1604,23 @@
           "references": "Cultural references",
           "downloads": "Downloads"
         },
-        "why": "Ndop is often reused and sometimes misattributed in so-called “African-inspired” web design. Citing its provenance supports thoughtful use rather than generic decoration.",
-        "explanation": "The CSS token reproduces the royal motif's circle grid, vectorized from archival textile pieces",
+        "why": "Ndop is a textile tradition documented in several Grassfields contexts. Legacy class names in the AVS code do not prove that a CSS pattern reproduces an archival object.",
+        "explanation": "The AVS CSS class is an original geometric composition inspired by some visual characteristics; it does not reproduce the Textile Museum of Canada object.",
         "practiceTitle": "Best practice",
-        "practice": "Reserve this motif for contexts related to authority or ceremony; avoid using it as generic decoration.",
+        "practice": "Present this class as an AVS graphic interpretation and cite a documented object when describing historical tradition.",
         "bestPractices": {
-          "opacity": "Use it at low opacity (8% maximum) as a background texture without reducing legibility.",
-          "credit": "Credit its source as “Ndop Bamoum, Cameroon” visibly in your project."
+          "opacity": "Use an opacity that preserves text legibility.",
+          "credit": "Distinguish the AVS preview from reference object T94.3021 at the Textile Museum of Canada."
         },
         "pitfalls": {
-          "civil": "Do not confuse it with Civil Ndop, which has fewer restrictions on use.",
-          "colors": "Avoid recoloring it far from its original indigo and ochre palette."
+          "civil": "Do not claim a historical variant or use without an object-specific reference.",
+          "colors": "The AVS preview palette is not presented as a universal traditional palette."
         },
-        "culturalReferences": "Visit Cultural Studies to learn more about the Bamum Kingdom and the Shümom script.",
-        "downloadSvg": "Ndop Bamoum — SVG file",
-        "downloadPalette": "Ndop Bamoum — palette",
-        "prev": "Kente Royale",
-        "next": "Bogolan Fanga"
+        "culturalReferences": "Primary reference: Textile Museum of Canada, Royal Display Cloth (Ndop), T94.3021. Interpretations of specific motifs still require verification.",
+        "downloadSvg": "Ndop — AVS SVG file",
+        "downloadPalette": "Ndop — AVS palette",
+        "prev": "Asante Kente",
+        "next": "Bògòlanfini"
       },
       "useCode": {
         "space": "Patterns",
@@ -1704,14 +1636,14 @@
         "optionalImportDescription": "You can also import the class names from the package:",
         "availableClasses": "Available classes",
         "classes": {
-          "kente": "Kente pattern (Ghana)",
-          "bogolan": "Bogolan pattern (Mali)",
-          "adinkra": "Adinkra symbols (Ghana)",
-          "ndebele": "Ndebele pattern (Zimbabwe)",
-          "ndop": "Ndop pattern (Cameroon)",
-          "wax": "Wax pattern (pan-African)",
-          "kuba": "Kuba pattern (DR Congo)",
-          "berber": "Berber pattern (North Africa)"
+          "kente": "AVS Kente preview",
+          "bogolan": "AVS bògòlanfini preview",
+          "adinkra": "AVS Adinkra preview",
+          "ndebele": "AVS Ndebele preview",
+          "ndop": "AVS Ndop preview",
+          "wax": "AVS wax preview",
+          "kuba": "AVS Kuba preview",
+          "berber": "AVS Amazigh preview"
         },
         "customization": "Customize with Tailwind",
         "bestPractices": {
@@ -1723,25 +1655,25 @@
         },
         "completeExample": "Complete @buni-design/patterns example",
         "prev": "Introduction",
-        "next": "Ndop Bamoum"
+        "next": "Ndop of the Grassfields"
       }
     },
     "etudesCulturelles": {
       "waxPanAfricain": {
         "metadata": {
-          "title": "Pan-African Wax - AVS Documentation",
-          "description": "Origin, symbolism and history of wax patterns."
+          "title": "Wax graphic preview - AVS Documentation",
+          "description": "AVS CSS preview; origins and pattern meanings still require documentation."
         },
-        "title": "Pan-African Wax",
-        "summary": "Cultural study of wax patterns across the African continent."
+        "title": "Wax graphic preview",
+        "summary": "This page does not present verified cultural research on wax patterns."
       }
     },
     "colors": {
       "colorPicker": {
         "space": "Colors",
         "title": "AVS Color Picker",
-        "summary": "The AVS picker organizes predefined and customizable African color palettes for your projects.",
-        "why": "Explore, filter, and create combinations inspired by traditional textiles, then export them in the format you need.",
+        "summary": "The AVS picker offers customizable demo palettes for your projects.",
+        "why": "Explore, filter, and create graphic color combinations, then export them in the format you need.",
         "structure": {
           "title": "Data structure",
           "description": "Palettes are stored in"
@@ -1750,11 +1682,11 @@
           "title": "Filters",
           "description": "Filter palettes by three criteria:",
           "region": "Region",
-          "regionValues": "West, Central, East, Southern, or North Africa, and Pan-African",
+          "regionValues": "International",
           "culture": "Culture",
-          "cultureValues": "Yoruba, Akan, Bamum, Maasai, Zulu, and others",
+          "cultureValues": "AVS design",
           "theme": "Theme",
-          "themeValues": "Classic, Royal, Nature, Textile, or Historical"
+          "themeValues": "Design"
         },
         "custom": {
           "title": "Create a custom palette",
@@ -1773,10 +1705,10 @@
         "space": "Colors",
         "title": "Create a design system",
         "summary": "Turn AVS palettes into a consistent design system for your application.",
-        "why": "A design system built around AVS colors supports visual consistency while respecting their cultural context.",
+        "why": "A design system built with AVS palettes supports visual consistency and customization.",
         "choose": {
           "title": "Step 1: choose a primary palette",
-          "description": "Choose a palette that fits your brand, such as AVS Core for a neutral identity or Kente Asante for a regal touch."
+          "description": "Choose an AVS graphic palette that fits your brand."
         },
         "tokens": {
           "title": "Step 2: define color tokens",
@@ -1792,7 +1724,7 @@
         },
         "documentation": {
           "title": "Step 5: document and maintain",
-          "description": "Record color choices and their cultural meaning to preserve context and keep the system consistent."
+          "description": "Record color choices and how they are used in your interface."
         },
         "toc": {
           "choose": "Choose a palette",
@@ -1833,57 +1765,57 @@
       "palette": {
         "space": "Colors",
         "title": "Main palette",
-        "summary": "Eight colors derived from natural pigments and dyes, each documented with its provenance.",
+        "summary": "Eight colors from the AVS graphic palette. They are not presented as documented historical pigments.",
         "copyHex": "Copy HEX code",
         "copied": "Copied!",
         "primary": {
-          "label": "Burnt earth",
-          "origin": "Yoruba pottery"
+          "label": "AVS primary color",
+          "origin": "AVS graphic palette"
         },
         "secondary": {
-          "label": "Natural linen",
-          "origin": "Fulani textile"
+          "label": "AVS secondary color",
+          "origin": "AVS graphic palette"
         },
         "accent": {
-          "label": "Obsidian",
-          "origin": "Kenyan basalt"
+          "label": "AVS accent color",
+          "origin": "AVS graphic palette"
         },
         "kente": {
-          "label": "Kente gold",
-          "origin": "Asante silk"
+          "label": "AVS Kente color",
+          "origin": "AVS graphic palette"
         },
         "ndop": {
-          "label": "Bamileke green",
-          "origin": "Plant pigments"
+          "label": "AVS Ndop color",
+          "origin": "AVS graphic palette"
         },
         "indigo": {
-          "label": "Bogolan blue",
-          "origin": "Bambara dye"
+          "label": "AVS indigo",
+          "origin": "AVS graphic palette"
         },
         "earth": {
-          "label": "Savanna ochre",
-          "origin": "Sahel clay"
+          "label": "AVS ochre",
+          "origin": "AVS graphic palette"
         },
         "raffia": {
-          "label": "Natural raffia",
-          "origin": "Palm fiber"
+          "label": "AVS beige",
+          "origin": "AVS graphic palette"
         },
         "toc": {
           "palette": "Main palette",
           "css": "CSS variables"
         },
-        "prev": "Bogolan Fanga",
+        "prev": "Bògòlanfini",
         "next": "Design tokens"
       },
       "introduction": {
         "metadata": {
           "title": "Introduction to AVS Colors",
-          "description": "Discover the African Visual Standard color system, inspired by traditional textiles and natural African pigments."
+          "description": "Discover the interface colors and graphic previews used by AVS."
         },
         "title": "Introduction to AVS Colors",
-        "summary": "Discover the African Visual Standard color system, inspired by traditional textiles and natural African pigments.",
+        "summary": "Discover the interface colors and graphic previews used by AVS.",
         "why": {
-          "description": "African colors carry deep history and symbolism. The AVS system allows you to create interfaces that resonate with the continent's visual identity while maintaining semantic consistency."
+          "description": "The colors on this page are AVS palette choices. No historical or cultural meaning is assigned without a specific source."
         },
         "explanation": {
           "conceptTitle": "Combo Concept",
@@ -2321,7 +2253,7 @@
       "form": {
         "fullName": "Full name",
         "specialty": "Specialty",
-        "specialtyHint": "Your area of expertise (Ndop, Bogolan…)",
+        "specialtyHint": "Your area of expertise (e.g. textile weaving)",
         "bio": "Bio",
         "bioHint": "Describe yourself in 280 characters or less",
         "location": "Location",
@@ -2339,13 +2271,13 @@
         "twitter": "Twitter / X"
       },
       "hints": {
-        "specialty": "Your area of expertise (Ndop, Bogolan…)",
+        "specialty": "Your area of expertise (e.g. textile weaving)",
         "bio": "Describe yourself in 280 characters or less"
       },
       "placeholders": {
         "name": "Amara Diop",
-        "specialty": "Ndop weaver",
-        "bio": "Traditional weaver, I have been documenting Ndop patterns for 20 years…",
+        "specialty": "Textile artisan (example)",
+        "bio": "Describe your practice, community, and the sources you consulted…",
         "location": "Foumban, Cameroon",
         "website": "https://example.com",
         "github": "username",
@@ -2844,9 +2776,9 @@
       "title": "Pattern Identity",
       "sub": "Step 1",
       "nameLocalLabel": "Local name",
-      "nameLocalPlaceholder": "Ndop (Ndoup)",
+      "nameLocalPlaceholder": "Local pattern name",
       "nameFrLabel": "Name (English / Main)",
-      "nameFrPlaceholder": "Bamoum Royal Ndop",
+      "nameFrPlaceholder": "Pattern name",
       "licenseLabel": "License",
       "patternTypeLabel": "Pattern type",
       "regionLabel": "Region",
@@ -2855,11 +2787,11 @@
       "countryHint": "E.g. CM for Cameroon",
       "chooseCountry": "Choose a code…",
       "peopleLabel": "People / Ethnicity",
-      "peoplePlaceholder": "Bamoum People (Bamum)",
+      "peoplePlaceholder": "Documented community (if known)",
       "flagLabel": "Flag (emoji)",
       "chooseFlag": "Choose a flag…",
       "kingdomLabel": "Kingdom",
-      "kingdomPlaceholder": "Bamoum Sultanate",
+      "kingdomPlaceholder": "Political entity (if documented)",
       "eraLabel": "Era",
       "eraPlaceholder": "17th century — present",
       "coordsLabel": "Coordinates (latitude, longitude)"
@@ -2874,7 +2806,7 @@
       "techniqueLabel": "Crafting technique",
       "techniquePlaceholder": "Materials, craftsmanship, manufacturing steps…",
       "symbolismMeaningLabel": "Symbolic meaning",
-      "symbolismMeaningPlaceholder": "Royalty, spirituality, protection against evil spirits…",
+      "symbolismMeaningPlaceholder": "Provide a source for the meaning and specify its context…",
       "symbolismUsageLabel": "Main usage",
       "symbolismUsagePlaceholder": "in which specific event is this used…",
       "ceremonialLabel": "Ceremonial usage",
@@ -2937,7 +2869,7 @@
   "colors": {
     "hero": {
       "title": "African color palettes",
-      "description": "Explore harmonies inspired by the continent's textiles, landscapes, and natural pigments."
+      "description": "Explore the AVS graphic color palettes."
     },
     "stats": {
       "combos": "Palettes",

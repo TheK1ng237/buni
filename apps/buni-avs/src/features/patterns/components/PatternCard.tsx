@@ -21,6 +21,10 @@ interface PatternCardProps {
 export function PatternCard({ pattern, index = 0, featured = false, className }: PatternCardProps) {
   const patternKey = pattern.type.toLowerCase() as keyof typeof CSS_PATTERN_MAP;
   const patternCSS = pattern.cssClass || CSS_PATTERN_MAP[patternKey] || CSS_PATTERN_MAP.kente;
+  const originLabel =
+    pattern.origin.country === 'À documenter' || pattern.origin.country === 'À vérifier'
+      ? 'À documenter'
+      : `${pattern.origin.country.toUpperCase()} · ${pattern.origin.region.replace('-', ' ')}`;
 
   return (
     <motion.article
@@ -79,7 +83,7 @@ export function PatternCard({ pattern, index = 0, featured = false, className }:
           <h3 className="font-display font-bold text-avs-accent line-clamp-1">{pattern.localName ?? pattern.name}</h3>
           <div className="mt-0.5 flex items-center gap-1 text-xs text-avs-accent/50">
             <MapPin size={10} aria-hidden />
-            <span>{pattern.origin.country.toUpperCase()} · {pattern.origin.region.replace('-', ' ')}</span>
+            <span>{originLabel}</span>
           </div>
           <p className="mt-2 text-xs text-avs-accent/60 line-clamp-2 leading-relaxed">{pattern.summary}</p>
 

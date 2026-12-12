@@ -3,7 +3,7 @@ import { DocPageTemplate, type DocTocEntry } from '../../doc-page-template';
 import { MotifSheet, type MotifData } from '../../motif-sheet';
 import { useTranslations } from '@/i18n';
 
-export const metadata: Metadata = { title: 'Kente Royale', description: 'Origine, symbolique et usages du motif Kente Royale.' };
+export const metadata: Metadata = { title: 'Kente Asante', description: 'Présentation documentée du kente et de son aperçu graphique AVS.' };
 
 export default function KenteRoyalePage() {
   const t = useTranslations('documentation.motifs.kenteRoyale');
@@ -19,13 +19,12 @@ export default function KenteRoyalePage() {
     symbolism: t('symbolism'),
     history: t('history'),
     variants: [
-      { name: 'Adweneasa', pattern: 'avs-pattern-kente-royale', note: t('variants.adweneasa') },
-      { name: 'Oyokoman', pattern: 'avs-pattern-kente-royale', note: t('variants.oyokoman') },
-      { name: 'Sika Fre Mogya', pattern: 'avs-pattern-kente-royale', note: t('variants.sikaFreMogya') },
+      { name: t('variants.adweneasa'), pattern: 'avs-pattern-kente-royale', note: t('variantNote') },
+      { name: t('variants.oyokoman'), pattern: 'avs-pattern-kente-royale', note: t('variantNote') },
+      { name: t('variants.sikaFreMogya'), pattern: 'avs-pattern-kente-royale', note: t('variantNote') },
     ],
     bibliography: [
-      { author: 'Ross, D.', work: 'Wrapped in Pride: Ghanaian Kente', year: '1998' },
-      { author: 'Boateng, B.', work: 'The Copyright Thing Doesn’t Work Here', year: '2011' },
+      { label: 'The Metropolitan Museum of Art — Kente, objet 85576', url: 'https://www.metmuseum.org/art/collection/search/85576' },
     ],
   };
   const toc: DocTocEntry[] = [

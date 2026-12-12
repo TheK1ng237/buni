@@ -15,19 +15,19 @@ export function ReferenceWhy() {
 export function ReferenceExplanation() {
   const { copied, copy } = useCopy();
   const palette = [
-    { name: 'avs-primary', hex: '#C0573E', label: 'Terre brûlée', origin: 'Poterie Yoruba', dark: false },
-    { name: 'avs-secondary', hex: '#F5EBE0', label: 'Lin naturel', origin: 'Tissu Fulani', dark: false },
-    { name: 'avs-accent', hex: '#1D1D1B', label: 'Obsidienne', origin: 'Basalte Kenya', dark: true },
-    { name: 'avs-kente', hex: '#D4A017', label: 'Or kente', origin: 'Fil soie Asante', dark: false },
-    { name: 'avs-ndop', hex: '#4A6741', label: 'Vert Bamiléké', origin: 'Plantes indigo', dark: true },
-    { name: 'avs-indigo', hex: '#2A4A6B', label: 'Bleu bogolan', origin: 'Teinture Bambara', dark: true },
-    { name: 'avs-earth', hex: '#8B4513', label: 'Ocre savane', origin: 'Argile du Sahel', dark: true },
-    { name: 'avs-raffia', hex: '#C8A96E', label: 'Raphia naturel', origin: 'Fibre de palmier', dark: false },
+    { name: 'avs-primary', hex: '#C0573E', label: 'Terre cuite AVS', origin: 'Palette AVS', dark: false },
+    { name: 'avs-secondary', hex: '#F5EBE0', label: 'Ivoire AVS', origin: 'Palette AVS', dark: false },
+    { name: 'avs-accent', hex: '#1D1D1B', label: 'Noir AVS', origin: 'Palette AVS', dark: true },
+    { name: 'avs-kente', hex: '#D4A017', label: 'Accent AVS', origin: 'Palette AVS', dark: false },
+    { name: 'avs-ndop', hex: '#4A6741', label: 'Vert AVS', origin: 'Palette AVS', dark: true },
+    { name: 'avs-indigo', hex: '#2A4A6B', label: 'Indigo AVS', origin: 'Palette AVS', dark: true },
+    { name: 'avs-earth', hex: '#8B4513', label: 'Brun terre AVS', origin: 'Palette AVS', dark: true },
+    { name: 'avs-raffia', hex: '#C8A96E', label: 'Beige doré AVS', origin: 'Palette AVS', dark: false },
   ];
 
   return (
     <>
-      <p>La palette AVS est extraite de pigments naturels africains. Chaque couleur est documentée avec sa source ethnographique primaire. Cliquez sur un swatch pour copier le HEX.</p>
+      <p>Les couleurs affichées sont des valeurs de la palette graphique AVS. Elles ne sont pas présentées comme des pigments historiques ni comme porteuses d’une signification culturelle. Cliquez sur un swatch pour copier le HEX.</p>
 
       <h3>Palette principale</h3>
       <div className="my-5 grid grid-cols-2 gap-3 sm:grid-cols-4">

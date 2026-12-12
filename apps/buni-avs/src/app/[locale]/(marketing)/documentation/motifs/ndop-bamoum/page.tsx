@@ -5,8 +5,8 @@ import { Callout } from '../../doc-primitives';
 import { useTranslations } from '@/i18n';
 
 export const metadata: Metadata = {
-  title: 'Ndop Bamoum',
-  description: 'Origine, symbolique et usages du motif Ndop Bamoum — documentation African Visual System.',
+  title: 'Ndop des Grassfields',
+  description: 'Repères documentés sur le ndop des Grassfields et son interprétation graphique AVS.',
 };
 
 export default function NdopBamoumPage() {
@@ -23,13 +23,12 @@ export default function NdopBamoumPage() {
     symbolism: t('symbolism'),
     history: t('history'),
     variants: [
-      { name: t('variants.royal.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variants.royal.note') },
-      { name: t('variants.civil.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variants.civil.note') },
-      { name: t('variants.funeral.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variants.funeral.note') },
+      { name: t('variants.royal.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variantNote') },
+      { name: t('variants.civil.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variantNote') },
+      { name: t('variants.funeral.title'), pattern: 'avs-pattern-ndop-sultan', note: t('variantNote') },
     ],
     bibliography: [
-      { author: 'Geary, C.', work: 'Images from Bamum', year: '1988' },
-      { author: 'Njoya, I.', work: 'Histoire et coutumes des Bamum', year: '1952' },
+      { label: 'Textile Museum of Canada — Royal Display Cloth (Ndop), T94.3021', url: 'https://textilemuseum.ca/collection/royal-display-cloth-ndop-t94-3021/' },
     ],
   };
   const toc: DocTocEntry[] = [
