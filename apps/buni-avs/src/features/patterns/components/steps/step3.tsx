@@ -1,9 +1,12 @@
 'use client';
 
+import { useState } from 'react';
 import { Check, Upload, X } from 'lucide-react';
 import { Field, StepTitle, AddRowBtn } from '../Patternform.primitives';
 import { FieldErrors, Step3Data } from '../../types';
-import { PatternColor, PatternSymbol } from '@buni-design/patterns';
+import { PatternColor } from '@buni-design/patterns';
+import { MAX_PATTERN_UPLOAD_SIZE_BYTES } from '../../types/uploads/pattern.upload';
+import type { UploadablePatternSymbol } from '../../types/uploads/pattern.upload';
 import { useTranslations } from '@/i18n';
 
 interface Step3Props {
@@ -18,7 +21,7 @@ interface Step3Props {
   onUpdateSource: (i: number, val: string) => void;
   onAddSource: () => void;
   onRemoveSource: (i: number) => void;
-  onUpdateSymbol: (i: number, patch: Partial<PatternSymbol>) => void;
+  onUpdateSymbol: (i: number, patch: Partial<UploadablePatternSymbol>) => void;
   onAddSymbol: () => void;
   onRemoveSymbol: (i: number) => void;
 }
@@ -31,6 +34,41 @@ export function Step3({
   onUpdateSymbol, onAddSymbol, onRemoveSymbol,
 }: Step3Props) {
   const t = useTranslations('patternForm.step3');
+  const [svgFileError, setSvgFileError] = useState('');
+  const [symbolImageErrors, setSymbolImageErrors] = useState<Record<number, string>>({});
+
+  const handleSvgFileChange = (file: File | null, input?: HTMLInputElement) => {
+    if (file && file.size > MAX_PATTERN_UPLOAD_SIZE_BYTES) {
+      setSvgFileError(t('imageTooLarge'));
+      onSvgFileChange(null);
+      if (input) input.value = '';
+      return;
+    }
+
+    setSvgFileError('');
+    onSvgFileChange(file);
+  };
+
+  const handleSymbolImageChange = (
+    index: number,
+    file: File | undefined,
+    input: HTMLInputElement,
+  ) => {
+    if (!file) return;
+
+    if (file.size > MAX_PATTERN_UPLOAD_SIZE_BYTES) {
+      setSymbolImageErrors((current) => ({ ...current, [index]: t('imageTooLarge') }));
+      input.value = '';
+      return;
+    }
+
+    setSymbolImageErrors((current) => {
+      const next = { ...current };
+      delete next[index];
+      return next;
+    });
+    onUpdateSymbol(index, { image: file, imageUrl: URL.createObjectURL(file) });
+  };
 
   return (
     <div className="space-y-6">
@@ -105,7 +143,11 @@ export function Step3({
       </Field>
 
       {/* ── SVG upload ────────────────────────────────────────────────────── */}
-      <Field label={t('svgUploadLabel')} hint={t('maxSizeHint')}>
+      <Field
+        label={t('svgUploadLabel')}
+        hint={t('maxSizeHint')}
+        error={svgFileError || errors['svgFile']}
+      >
         <label
           className={`
             group flex cursor-pointer flex-col items-center gap-3 rounded-2xl border-2 border-dashed px-6 py-10 transition-all duration-200
@@ -143,14 +185,16 @@ export function Step3({
             type="file"
             accept=".svg"
             className="sr-only"
-            onChange={(e) => onSvgFileChange(e.target.files?.[0] ?? null)}
+            onChange={(e) =>
+              handleSvgFileChange(e.currentTarget.files?.[0] ?? null, e.currentTarget)
+            }
           />
         </label>
 
         {svgFile && (
           <button
             type="button"
-            onClick={() => onSvgFileChange(null)}
+            onClick={() => handleSvgFileChange(null)}
             className="mt-2 flex items-center gap-1.5 text-xs text-avs-accent/40 transition-colors hover:text-red-500"
           >
             <X size={11} /> {t('changeSvg')}
@@ -235,8 +279,13 @@ export function Step3({
               key={i}
               index={i}
               symbol={sym}
+              imageError={symbolImageErrors[i]}
+              onImageChange={(file, input) => handleSymbolImageChange(i, file, input)}
               onChange={(patch) => onUpdateSymbol(i, patch)}
-              onRemove={() => onRemoveSymbol(i)}
+              onRemove={() => {
+                setSymbolImageErrors({});
+                onRemoveSymbol(i);
+              }}
             />
           ))}
           <AddRowBtn label={t('addSymbol')} onClick={onAddSymbol} />
@@ -251,11 +300,13 @@ export function Step3({
 // ─────────────────────────────────────────────────────────────────────────────
 
 function SymbolCard({
-  index, symbol, onChange, onRemove,
+  index, symbol, imageError, onImageChange, onChange, onRemove,
 }: {
   index: number;
-  symbol: PatternSymbol;
-  onChange: (patch: Partial<PatternSymbol>) => void;
+  symbol: UploadablePatternSymbol;
+  imageError?: string;
+  onImageChange: (file: File | undefined, input: HTMLInputElement) => void;
+  onChange: (patch: Partial<UploadablePatternSymbol>) => void;
   onRemove: () => void;
 }) {
   const t = useTranslations('patternForm.step3');
@@ -328,6 +379,7 @@ function SymbolCard({
         <p className="mb-1.5 font-mono text-[9px] font-bold uppercase tracking-[0.15em] text-avs-accent/40">
           Image du symbole
         </p>
+        <p className="mb-1.5 text-[11px] text-avs-accent/40">{t('symbolImageMaxSizeHint')}</p>
         <label
           className="flex cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-dashed border-avs-accent/20 p-4 transition-colors hover:border-avs-primary/40 hover:bg-avs-accent/5"
           htmlFor={`symbol-image-${index}`}
@@ -354,10 +406,14 @@ function SymbolCard({
           accept="image/*"
           className="sr-only"
           onChange={(e) => {
-            const file = e.target.files?.[0];
-            if (file) onChange({ imageUrl: URL.createObjectURL(file) });
+            onImageChange(e.currentTarget.files?.[0], e.currentTarget);
           }}
         />
+        {imageError && (
+          <p role="alert" className="mt-1.5 text-xs font-medium text-red-500">
+            {imageError}
+          </p>
+        )}
       </div>
     </div>
   );
