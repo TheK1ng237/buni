@@ -4,24 +4,32 @@ import * as React from 'react';
 import Link from 'next/link';
 import { useTranslations, useLocale } from '@/i18n';
 import { ArrowUpRight } from 'lucide-react';
-import { BuniIcon } from '@buni/icon-react';
+import { useTheme } from 'next-themes';
 
 export function Footer() {
   const t = useTranslations('footer');
   const locale = useLocale();
+  const { theme } = useTheme();
 
   return (
     <footer className="border-t border-avs-accent/10 bg-avs-secondary pt-16 pb-12 transition-colors">
       <div className="avs-container">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-avs-accent/10">
           <div className="md:col-span-2 space-y-4">
-            <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded-avs bg-avs-primary text-avs-secondary flex items-center justify-center font-bold text-sm shadow-avs">
-                <BuniIcon name="home" size={17} />
+            <div className="flex items-center gap-3">
+              <img
+                src={theme === 'dark' ? '/logo_fond_noir.png' : '/logo_fond_blanc.png'}
+                alt="Logo Buni"
+                className="h-7 w-7 rounded-xl object-contain"
+              />
+              <div className="flex flex-col leading-tight">
+                <span className="font-display text-avs-accent text-[15px] font-black tracking-tight">
+                  Buni
+                </span>
+                <span className="text-avs-primary font-mono text-[9px] font-bold tracking-[0.18em]">
+                  icons
+                </span>
               </div>
-              <span className="font-display font-black tracking-wider text-lg text-avs-accent">
-                BUNI<span className="text-avs-primary">.</span>ICON
-              </span>
             </div>
             <p className="text-sm text-avs-accent/70 max-w-md leading-relaxed font-sans">
               {t('manifesto')}

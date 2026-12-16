@@ -5,13 +5,14 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useTranslations, useLocale } from '@/i18n';
 import { Search, Globe } from 'lucide-react';
-import { BuniIcon } from '@buni/icon-react';
+import { useTheme } from 'next-themes';
 
 export function Header() {
   const t = useTranslations('nav');
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
+  const { theme } = useTheme();
 
   const otherLocale = locale === 'fr' ? 'en' : 'fr';
 
@@ -24,16 +25,22 @@ export function Header() {
     <header className="sticky top-0 z-40 w-full border-b border-avs-accent/10 bg-avs-secondary/95 backdrop-blur-md transition-colors">
       <div className="avs-container flex h-16 items-center justify-between gap-4">
         <div className="flex items-center gap-6">
-          <Link href={`/${locale}` as any} className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded-avs bg-avs-primary text-avs-secondary flex items-center justify-center font-bold text-base shadow-avs group-hover:scale-105 transition-transform">
-              <BuniIcon name="home" size={20} strokeWidth={2} />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-display font-black tracking-wider text-lg leading-none text-avs-accent">
-                BUNI<span className="text-avs-primary">.</span>ICON
+          <Link
+            href={`/${locale}` as any}
+            className="group flex shrink-0 items-center gap-3"
+            aria-label="Buni Icons — Accueil"
+          >
+            <img
+              src={theme === 'dark' ? '/logo_fond_noir.png' : '/logo_fond_blanc.png'}
+              alt="Logo Buni"
+              className="h-10 w-10 rounded-xl object-contain"
+            />
+            <div className="flex flex-col leading-tight">
+              <span className="font-display text-avs-accent text-[15px] font-black tracking-tight">
+                Buni
               </span>
-              <span className="text-xs text-avs-accent/60">
-                Core 30 · SVG
+              <span className="text-avs-primary font-mono text-[9px] font-bold tracking-[0.18em]">
+                icons
               </span>
             </div>
           </Link>
