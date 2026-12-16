@@ -164,13 +164,13 @@ interface ErrorBoundaryProps {
   children:  ReactNode;
   fallback?: ReactNode;
 }
-interface ErrorBoundaryState { hasError: boolean; message: string; }
+interface ErrorBoundaryState { hasError: boolean; }
 
 export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
-  override state: ErrorBoundaryState = { hasError: false, message: '' };
+  override state: ErrorBoundaryState = { hasError: false };
 
-  static getDerivedStateFromError(error: Error): ErrorBoundaryState {
-    return { hasError: true, message: error.message };
+  static getDerivedStateFromError(): ErrorBoundaryState {
+    return { hasError: true };
   }
 
   override componentDidCatch(error: Error, info: ErrorInfo): void {
@@ -179,6 +179,24 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
 
   override render(): ReactNode {
     if (this.state.hasError) {
+      const isEnglish =
+        typeof document !== 'undefined' && document.documentElement.lang.startsWith('en');
+      const copy = isEnglish
+        ? {
+            title: 'Something went wrong',
+            message: 'Please reload the page. If the problem continues, try again later.',
+            reload: 'Reload page',
+            retry: 'Try again',
+            captured: 'We recorded the issue to help resolve it.',
+          }
+        : {
+            title: 'Oups, quelque chose s’est mal passé',
+            message: 'Rechargez la page. Si le problème persiste, réessayez un peu plus tard.',
+            reload: 'Recharger la page',
+            retry: 'Réessayer',
+            captured: 'Le problème a été enregistré pour nous aider à le corriger.',
+          };
+
       return this.props.fallback ?? (
         <div 
           role="alert" 
@@ -202,11 +220,11 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
             </div>
             
             <h2 className="mb-2 font-display text-2xl font-semibold" style={{ color: 'var(--avs-accent, #1D1D1B)' }}>
-              Oups, quelque chose s'est mal passé
+              {copy.title}
             </h2>
             
             <p className="mb-6 text-sm leading-relaxed" style={{ color: 'var(--avs-accent, #1D1D1B)', opacity: 0.65 }}>
-              {this.state.message || "Une erreur inattendue s'est produite. Veuillez réessayer ou contacter le support si le problème persiste."}
+              {copy.message}
             </p>
             
             <div className="flex gap-3">
@@ -220,11 +238,11 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
                 }}
               >
                 <i className="pi pi-refresh mr-2" style={{ fontSize: '12px' }} />
-                Recharger la page
+                {copy.reload}
               </button>
               
               <button
-                onClick={() => this.setState({ hasError: false, message: '' })}
+                onClick={() => this.setState({ hasError: false })}
                 className="rounded-xl px-5 py-2.5 text-sm font-semibold transition-all hover:scale-105"
                 style={{ 
                   background: 'transparent',
@@ -232,13 +250,13 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
                   border: '1px solid rgba(192,87,62,0.2)'
                 }}
               >
-                Réessayer
+                {copy.retry}
               </button>
             </div>
             
             <div className="mt-8 flex items-center gap-2 text-xs" style={{ color: 'var(--avs-accent, #1D1D1B)', opacity: 0.4 }}>
               <i className="pi pi-code" style={{ fontSize: '11px' }} />
-              <span>Erreur capturée par ErrorBoundary</span>
+              <span>{copy.captured}</span>
             </div>
           </motion.div>
         </div>

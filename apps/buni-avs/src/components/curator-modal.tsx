@@ -3,8 +3,10 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Sparkles, MapPin, AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react';
+import { useTranslations } from '@/i18n';
 import { useBecomeCurator } from '@/features/user/hooks/useUser';
 import { BecomeCuratorInput, BecomeCuratorSchema } from '@/features/user/schemas/user.schema';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // TYPES
@@ -59,6 +61,7 @@ function Field({ label, error, required, hint, children }: {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export default function CuratorModal({ isOpen, onClose, onSuccess }: CuratorModalProps) {
+  const errorT = useTranslations('errors');
   const [form, setForm] = useState<CuratorForm>({
     bio: '',
     specialty: '',
@@ -77,7 +80,20 @@ export default function CuratorModal({ isOpen, onClose, onSuccess }: CuratorModa
     const result = BecomeCuratorSchema.safeParse(form);
     if (!result.success) {
       const fe: CuratorFieldErrors = {};
-      result.error.issues.forEach((e) => { if (e.path[0]) fe[e.path[0] as keyof CuratorForm] = e.message; });
+      result.error.issues.forEach((issue) => {
+        if (!issue.path[0]) return;
+
+        let message = errorT('invalidField');
+        if (issue.code === 'too_small') {
+          message = errorT('minCharacters', { count: Number(issue.minimum) });
+        } else if (issue.code === 'too_big') {
+          message = errorT('maxCharacters', { count: Number(issue.maximum) });
+        } else if (issue.code === 'invalid_format' && issue.format === 'url') {
+          message = errorT('invalidUrl');
+        }
+
+        fe[issue.path[0] as keyof CuratorForm] = message;
+      });
       setErrors(fe);
       return;
     }
@@ -88,7 +104,7 @@ export default function CuratorModal({ isOpen, onClose, onSuccess }: CuratorModa
       onClose();
     } catch (error) {
       console.error('Failed to submit curator request:', error);
-      setErrors({ submit: error instanceof Error ? error.message : 'Erreur lors de la soumission' });
+      setErrors({ submit: errorT(getUserFacingErrorKey(error)) });
     }
   };
 

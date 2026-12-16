@@ -14,6 +14,8 @@ import { formatNumber } from '@buni/utils';
 import { patternRepository } from '@/features/patterns/repositories/pattern.repository';
 import { PATTERN_CATALOG } from '@buni-design/patterns';
 import { saveBlob } from '@/features/patterns/utils/css-pattern-svg';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
+import { useTranslations } from '@/i18n';
 
 const SECTIONS = [
   { id: 'histoire', label: 'Histoire' },
@@ -26,6 +28,7 @@ const SECTIONS = [
 type SectionId = (typeof SECTIONS)[number]['id'];
 
 export function PatternSheet({ pattern }: { pattern: any }) {
+  const errorT = useTranslations('errors');
   const [activeSymbol, setActiveSymbol] = useState<any>(null);
   const [activeSection, setActiveSection] = useState<SectionId>('histoire');
   const [isDownloading, setIsDownloading] = useState(false);
@@ -65,13 +68,10 @@ export function PatternSheet({ pattern }: { pattern: any }) {
       });
     } catch (error) {
       console.error('Download failed:', error);
-      const errorMessage = error instanceof Error ? error.message : '';
       add({
         variant: 'error',
         title: 'Échec du téléchargement',
-        message: errorMessage
-          ? `Le téléchargement a échoué : ${errorMessage}`
-          : 'Une erreur est survenue lors du téléchargement. Veuillez réessayer.',
+        message: errorT(getUserFacingErrorKey(error)),
       });
     } finally {
       setIsDownloading(false);

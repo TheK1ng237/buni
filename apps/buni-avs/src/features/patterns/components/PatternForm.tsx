@@ -30,6 +30,7 @@ import { usePatternForm } from '../hooks/Usepatternform';
 import { useUpdateStatus } from '../hooks/usePatternActions';
 
 import { useTranslations } from '@/i18n';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // STEPPER
@@ -94,6 +95,7 @@ export function PatternForm({ initialPattern }: PatternFormProps) {
   const router = useRouter();
   const form = usePatternForm(initialPattern);
   const t = useTranslations('patternForm');
+  const errorT = useTranslations('errors');
   const { isAdmin } = useAuth();
   const { add } = useToast();
   const statusMutation = useUpdateStatus();
@@ -166,7 +168,7 @@ export function PatternForm({ initialPattern }: PatternFormProps) {
           add({
             variant: 'error',
             title: 'Mise à jour impossible',
-            message: error instanceof Error ? error.message : 'Veuillez réessayer.',
+            message: errorT(getUserFacingErrorKey(error)),
           });
         },
       }

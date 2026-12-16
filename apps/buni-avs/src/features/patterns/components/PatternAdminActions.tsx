@@ -10,6 +10,8 @@ import React from 'react';
 import { formatDate } from '@buni/utils';
 import { useToggleFeature } from '../hooks/usePatternActions';
 import type { Pattern } from '../types';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
+import { useTranslations } from '@/i18n';
 
 interface PatternAdminActionsProps {
   pattern: Pattern;
@@ -27,6 +29,7 @@ export function PatternAdminActions({
   onActionComplete,
 }: PatternAdminActionsProps) {
   const featureToggle = useToggleFeature();
+  const errorT = useTranslations('errors');
 
   const handleToggleFeature = async () => {
     onActionStart?.();
@@ -77,7 +80,7 @@ export function PatternAdminActions({
         <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">
           <p className="font-medium">Une erreur est survenue</p>
           <p className="mt-1 text-red-600">
-            {featureToggle.error?.message || 'Veuillez réessayer'}
+            {errorT(getUserFacingErrorKey(featureToggle.error))}
           </p>
         </div>
       )}

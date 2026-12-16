@@ -235,11 +235,11 @@ export default function RegisterPage() {
           message: t('toast.success.message')
         });
       },
-      onError: (err) => {
+      onError: () => {
         add({
           variant: 'error',
           title: t('toast.error.title'),
-          message: err?.message || t('toast.error.message')
+          message: t('toast.error.message')
         });
       }
     });

@@ -11,8 +11,10 @@ import { useGithubLogin } from '../hooks/useGithubLogin';
 import { useToast, BuniLoader } from '@buni-design/ui';
 import { GoogleLoginButton } from '@buni/auth';
 import { useTheme } from 'next-themes';
+import { useTranslations } from '@/i18n';
 
 export function LoginForm() {
+  const errorT = useTranslations('errors');
   const { mutate, isPending, error } = useLogin();
   const { theme } = useTheme();
   const [formData, setFormData] = useState({ email: '', password: '' });
@@ -92,11 +94,11 @@ export function LoginForm() {
           message: 'Bienvenue ! Vous êtes maintenant connecté.'
         });
       },
-      onError: (err) => {
+      onError: () => {
         add({
           variant: 'error',
           title: 'Échec de la connexion',
-          message: err?.message || 'Email ou mot de passe incorrect. Veuillez réessayer.'
+          message: errorT('invalidCredentials'),
         });
       }
     });
@@ -150,7 +152,7 @@ export function LoginForm() {
           />
         </div>
 
-        {error && <p className="text-sm text-red-500">{error.message}</p>}
+        {error && <p className="text-sm text-red-500">{errorT('invalidCredentials')}</p>}
 
         <Button type="submit" className="w-full" disabled={isPending}>
           {isPending ? (
