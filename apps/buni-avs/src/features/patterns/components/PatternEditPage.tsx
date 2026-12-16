@@ -5,6 +5,8 @@ import { useRouter } from 'next/navigation';
 import { PatternForm } from './PatternForm';
 import { loadPattern } from '../usecases/load-pattern.usecase';
 import type { Pattern } from '@buni-design/patterns';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
+import { useTranslations } from '@/i18n';
 
 interface PatternEditPageProps {
   slug: string;
@@ -12,6 +14,7 @@ interface PatternEditPageProps {
 
 export default function PatternEditPage({ slug }: PatternEditPageProps) {
   const router = useRouter();
+  const errorT = useTranslations('errors');
   const [pattern, setPattern] = useState<Pattern | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -24,14 +27,14 @@ export default function PatternEditPage({ slug }: PatternEditPageProps) {
         setPattern(data);
       } catch (err) {
         console.error('Erreur lors du chargement du pattern:', err);
-        setError('Pattern non trouvé');
+        setError(errorT(getUserFacingErrorKey(err)));
       } finally {
         setLoading(false);
       }
     };
 
     fetchPattern();
-  }, [slug]);
+  }, [slug, errorT]);
 
   if (loading) {
     return (

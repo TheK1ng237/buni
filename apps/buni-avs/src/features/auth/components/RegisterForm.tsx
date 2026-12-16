@@ -11,8 +11,11 @@ import { useGithubLogin } from '../hooks/useGithubLogin';
 import { useToast, BuniLoader } from '@buni-design/ui';
 import { GoogleLoginButton } from '@buni/auth';
 import { useTheme } from 'next-themes';
+import { useTranslations } from '@/i18n';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
 
 export function RegisterForm() {
+  const errorT = useTranslations('errors');
   const { mutate, isPending, error } = useRegister();
   const { theme } = useTheme();
   const [formData, setFormData] = useState({
@@ -45,8 +48,8 @@ export function RegisterForm() {
         onError: () => {
           add({ 
             variant: 'error', 
-            title: 'Échec de la création', 
-            message: 'Erreur lors de la création du compte avec GitHub.' 
+            title: errorT('errorTitle'),
+            message: errorT('registrationFailed'),
           });
         }
       });
@@ -67,8 +70,8 @@ export function RegisterForm() {
       onError: () => {
         add({ 
           variant: 'error', 
-          title: 'Échec de la création', 
-          message: 'Erreur lors de la création du compte avec Google.' 
+          title: errorT('errorTitle'),
+          message: errorT('registrationFailed'),
         });
       }
     });
@@ -77,8 +80,8 @@ export function RegisterForm() {
   const handleGoogleError = () => {
     add({ 
       variant: 'error', 
-      title: 'Échec de la création', 
-      message: 'Erreur lors de l\'authentification Google.' 
+      title: errorT('errorTitle'),
+      message: errorT('registrationFailed'),
     });
   };
 
@@ -96,8 +99,8 @@ export function RegisterForm() {
     if (formData.password !== formData.confirmPassword) {
       add({
         variant: 'error',
-        title: 'Validation error',
-        message: 'Les mots de passe ne correspondent pas.',
+        title: errorT('validationTitle'),
+        message: errorT('passwordMismatch'),
       });
       return;
     }
@@ -106,8 +109,8 @@ export function RegisterForm() {
     if (formData.password.length < 8) {
       add({
         variant: 'error',
-        title: 'Validation error',
-        message: 'Le mot de passe doit contenir au moins 8 caractères.',
+        title: errorT('validationTitle'),
+        message: errorT('passwordTooShort'),
       });
       return;
     }
@@ -115,8 +118,8 @@ export function RegisterForm() {
     if (!/[A-Z]/.test(formData.password)) {
       add({
         variant: 'error',
-        title: 'Validation error',
-        message: 'Le mot de passe doit contenir au moins une majuscule.',
+        title: errorT('validationTitle'),
+        message: errorT('passwordUppercase'),
       });
       return;
     }
@@ -124,8 +127,8 @@ export function RegisterForm() {
     if (!/[0-9]/.test(formData.password)) {
       add({
         variant: 'error',
-        title: 'Validation error',
-        message: 'Le mot de passe doit contenir au moins un chiffre.',
+        title: errorT('validationTitle'),
+        message: errorT('passwordNumber'),
       });
       return;
     }
@@ -138,11 +141,11 @@ export function RegisterForm() {
           message: 'Votre compte a été créé avec succès. Bienvenue dans la communauté AVS !'
         });
       },
-      onError: (err) => {
+      onError: () => {
         add({
           variant: 'error',
-          title: 'Échec de la création',
-          message: err?.message || 'Une erreur est survenue lors de la création du compte. Veuillez réessayer.'
+          title: errorT('errorTitle'),
+          message: errorT('registrationFailed'),
         });
       }
     });
@@ -271,7 +274,11 @@ export function RegisterForm() {
           </div>
         </div>
 
-        {error && typeof error === 'string' && <p className="text-sm text-red-500">{error}</p>}
+        {error && (
+          <p className="text-sm text-red-500">
+            {errorT(getUserFacingErrorKey(error))}
+          </p>
+        )}
 
         <Button type="submit" className="w-full" disabled={isPending}>
           {isPending ? (

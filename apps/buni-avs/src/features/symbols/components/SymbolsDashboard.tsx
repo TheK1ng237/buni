@@ -17,6 +17,8 @@ import {
 import { useAuth } from '@buni/auth';
 import { usePatterns } from '@/features/patterns/hooks/usePatterns';
 import { AVS_COLORS } from '@/core/constants/avs';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
+import { useTranslations } from '@/i18n';
 import {
   useCreateSymbol,
   useDeleteSymbol,
@@ -78,6 +80,7 @@ function SymbolCardArtwork({ symbol }: { symbol: SymbolRecord }) {
 }
 
 export function SymbolsDashboard() {
+  const errorT = useTranslations('errors');
   const { user, isCurator } = useAuth();
   const { data: patterns = [], isLoading: patternsLoading } = usePatterns({ perPage: 100 });
   const { data: symbols = [], isLoading, error: loadError } = useManagedSymbols();
@@ -168,7 +171,7 @@ export function SymbolsDashboard() {
       setEditorOpen(false);
       setImageFile(null);
     } catch (saveError) {
-      setActionError(saveError instanceof Error ? saveError.message : 'Enregistrement impossible.');
+      setActionError(errorT(getUserFacingErrorKey(saveError)));
     }
   }
 
@@ -183,9 +186,7 @@ export function SymbolsDashboard() {
       setNotice('Le symbole a été supprimé.');
       setDeleteTarget(null);
     } catch (deleteError) {
-      setActionError(
-        deleteError instanceof Error ? deleteError.message : 'Suppression impossible.'
-      );
+      setActionError(errorT(getUserFacingErrorKey(deleteError)));
     } finally {
       setDeletingId(null);
     }
@@ -199,9 +200,7 @@ export function SymbolsDashboard() {
       await updateStatusMutation.mutateAsync({ id: symbol.id, status });
       setNotice('Le statut du symbole a été mis à jour.');
     } catch (statusError) {
-      setActionError(
-        statusError instanceof Error ? statusError.message : 'Modification du statut impossible.'
-      );
+      setActionError(errorT(getUserFacingErrorKey(statusError)));
     }
   }
 

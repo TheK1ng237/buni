@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
+import { useTranslations } from '@/i18n';
 
 interface SvgPatternDisplayProps {
   patternKey: string;
@@ -16,6 +18,7 @@ export function SvgPatternDisplay({
   alt = 'Motif SVG',
   priority = false,
 }: SvgPatternDisplayProps) {
+  const errorT = useTranslations('errors');
   const [svgContent, setSvgContent] = useState<string>('');
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -31,7 +34,7 @@ export function SvgPatternDisplay({
         setSvgContent(svg);
         setError(null);
       } catch (err) {
-        setError(err instanceof Error ? err.message : 'Unknown error');
+        setError(errorT(getUserFacingErrorKey(err)));
         console.error(`Error loading SVG pattern ${patternKey}:`, err);
       } finally {
         setIsLoading(false);
@@ -39,7 +42,7 @@ export function SvgPatternDisplay({
     };
 
     loadSvg();
-  }, [patternKey]);
+  }, [patternKey, errorT]);
 
   if (isLoading) {
     return <div className={`${className} bg-gray-200 animate-pulse`} />;

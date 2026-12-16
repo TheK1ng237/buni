@@ -3,10 +3,12 @@ import { useRouter } from 'next/navigation';
 import type { ZodSchema } from 'zod';
 import { z } from 'zod';
 import { useToast } from '@buni-design/ui';
+import { useTranslations } from '@/i18n';
 
 import { Step1Schema, Step2Schema, Step3Schema } from '../schemas/create-pattern.schema';
 import { createPattern, CreatePatternError } from '../usecases/create-pattern.usecase';
 import { updatePattern, UpdatePatternError } from '../usecases/update-pattern.usecase';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
 
 import { DEFAULT_COLORS, DEFAULT_SYMBOL } from '../constants/pattern.constants';
 
@@ -46,6 +48,7 @@ const INITIAL_S3: Partial<Step3Data> = {
 export function usePatternForm(initialPattern?: Pattern) {
   const router = useRouter();
   const toast = useToast();
+  const errorT = useTranslations('errors');
 
   const [currentStep, setCurrentStep] = useState(0);
   const [loading, setLoading] = useState(false);
@@ -56,6 +59,40 @@ export function usePatternForm(initialPattern?: Pattern) {
   const [step1, setStep1] = useState<Partial<Step1Data>>(INITIAL_S1);
   const [step2, setStep2] = useState<Partial<Step2Data>>(INITIAL_S2);
   const [step3, setStep3] = useState<Partial<Step3Data>>(INITIAL_S3);
+
+  const getValidationMessage = useCallback(
+    (issue: z.ZodError['issues'][number]): string => {
+      const field = issue.path[issue.path.length - 1];
+      if ((issue.code === 'too_small' || issue.code === 'too_big') && field === 'country') {
+        return errorT('countryCode');
+      }
+
+      if (issue.code === 'too_small') {
+        const count = Number(issue.minimum);
+        return issue.origin === 'array'
+          ? errorT('minItems', { count })
+          : errorT('minCharacters', { count });
+      }
+
+      if (issue.code === 'too_big') {
+        const count = Number(issue.maximum);
+        return issue.origin === 'array'
+          ? errorT('maxItems', { count })
+          : errorT('maxCharacters', { count });
+      }
+
+      if (issue.code === 'invalid_format') {
+        if (issue.format === 'email') return errorT('invalidEmail');
+        if (issue.format === 'url') return errorT('invalidUrl');
+        return errorT('invalidFormat');
+      }
+
+      if (issue.code === 'invalid_value') return errorT('invalidOption');
+      if (issue.code === 'custom' && field === 'image') return errorT('imageTooLarge');
+      return errorT('invalidField');
+    },
+    [errorT]
+  );
 
   // Initialize form with pattern data if provided
   useEffect(() => {
@@ -121,18 +158,18 @@ export function usePatternForm(initialPattern?: Pattern) {
       result.error.issues.forEach((issue) => {
         if (issue.path.length > 0) {
           const path = issue.path.join('.');
-          fieldErrors[path] = issue.message;
+          fieldErrors[path] = getValidationMessage(issue);
 
           const topKey = String(issue.path[0]);
           if (!fieldErrors[topKey]) {
-            fieldErrors[topKey] = issue.message;
+            fieldErrors[topKey] = getValidationMessage(issue);
           }
         }
       });
       setErrors(fieldErrors);
       return false;
     },
-    [step1, step2, step3]
+    [step1, step2, step3, getValidationMessage]
   );
 
   // ── Navigation ─────────────────────────────────────────────────────────────
@@ -255,7 +292,7 @@ export function usePatternForm(initialPattern?: Pattern) {
       if (!result.success) {
         const fieldErrors: FieldErrors = {};
         result.error.issues.forEach((i) => {
-          if (i.path[0]) fieldErrors[String(i.path[0])] = i.message;
+          if (i.path[0]) fieldErrors[String(i.path[0])] = getValidationMessage(i);
         });
         setErrors(fieldErrors);
         setCurrentStep(s); // Jump to the offending step
@@ -302,15 +339,20 @@ export function usePatternForm(initialPattern?: Pattern) {
       
       router.push(destination as Route);
     } catch (err) {
-      if (err instanceof CreatePatternError || err instanceof UpdatePatternError) {
-        setErrors({ submit: err.message, ...err.fieldErrors });
-      } else {
-        setErrors({ submit: 'Une erreur inattendue est survenue. Veuillez réessayer.' });
-      }
+      const backendFieldErrors =
+        err instanceof CreatePatternError || err instanceof UpdatePatternError
+          ? err.fieldErrors ?? {}
+          : {};
+      setErrors({
+        ...Object.fromEntries(
+          Object.keys(backendFieldErrors).map((field) => [field, errorT('invalidField')])
+        ),
+        submit: errorT(getUserFacingErrorKey(err)),
+      });
     } finally {
       setLoading(false);
     }
-  }, [step1, step2, step3, svgFile, router, initialPattern]);
+  }, [step1, step2, step3, svgFile, router, initialPattern, getValidationMessage, errorT]);
 
   // ── Return ─────────────────────────────────────────────────────────────────
 

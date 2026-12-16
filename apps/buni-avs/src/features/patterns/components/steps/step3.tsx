@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Check, Upload, X } from 'lucide-react';
+import { Check, Plus, Upload, X } from 'lucide-react';
 import { Field, StepTitle, AddRowBtn } from '../Patternform.primitives';
 import { FieldErrors, Step3Data } from '../../types';
 import { PatternColor } from '@buni-design/patterns';
@@ -36,6 +36,8 @@ export function Step3({
   const t = useTranslations('patternForm.step3');
   const [svgFileError, setSvgFileError] = useState('');
   const [symbolImageErrors, setSymbolImageErrors] = useState<Record<number, string>>({});
+  const [isArtisanQuoteOpen, setIsArtisanQuoteOpen] = useState(false);
+  const showArtisanQuote = isArtisanQuoteOpen || Boolean(data.artisanQuote);
 
   const handleSvgFileChange = (file: File | null, input?: HTMLInputElement) => {
     if (file && file.size > MAX_PATTERN_UPLOAD_SIZE_BYTES) {
@@ -203,49 +205,71 @@ export function Step3({
       </Field>
 
       {/* ── Artisan quote ─────────────────────────────────────────────────── */}
-      <Field label="Citation d'artisan (optionnel)">
-        <div className="space-y-3">
-          <textarea
-            rows={2}
-            className="avs-input resize-none"
-            value={data.artisanQuote?.text ?? ''}
-            onChange={(e) =>
-              onChange({
-                artisanQuote: {
-                  ...(data.artisanQuote ?? { author: '', role: '', country: '' }),
-                  text: e.target.value,
-                },
-              })
-            }
-            placeholder="Le Kente ne se porte pas, il se lit. Chaque fil est une lettre…"
-          />
-          <div className="grid gap-3 sm:grid-cols-3">
-            {(['author', 'role', 'country'] as const).map((field) => (
-              <input
-                key={field}
-                className="avs-input"
-                value={data.artisanQuote?.[field] ?? ''}
-                onChange={(e) =>
-                  onChange({
-                    artisanQuote: {
-                      text: data.artisanQuote?.text ?? '',
-                      author: data.artisanQuote?.author ?? '',
-                      role: data.artisanQuote?.role ?? '',
-                      country: data.artisanQuote?.country ?? '',
-                      [field]: e.target.value,
-                    },
-                  })
-                }
-                placeholder={
-                  field === 'author' ? "Nom de l'artisan"
-                  : field === 'role'  ? 'Rôle'
-                  : 'Pays'
-                }
-              />
-            ))}
+      {showArtisanQuote ? (
+        <Field label={t('artisanQuoteLabel')}>
+          <div className="space-y-3">
+            <textarea
+              rows={2}
+              className="avs-input resize-none"
+              value={data.artisanQuote?.text ?? ''}
+              onChange={(e) =>
+                onChange({
+                  artisanQuote: {
+                    ...(data.artisanQuote ?? { author: '', role: '', country: '' }),
+                    text: e.target.value,
+                  },
+                })
+              }
+              placeholder={t('artisanQuotePlaceholder')}
+            />
+            <div className="grid gap-3 sm:grid-cols-3">
+              {(['author', 'role', 'country'] as const).map((field) => (
+                <input
+                  key={field}
+                  className="avs-input"
+                  value={data.artisanQuote?.[field] ?? ''}
+                  onChange={(e) =>
+                    onChange({
+                      artisanQuote: {
+                        text: data.artisanQuote?.text ?? '',
+                        author: data.artisanQuote?.author ?? '',
+                        role: data.artisanQuote?.role ?? '',
+                        country: data.artisanQuote?.country ?? '',
+                        [field]: e.target.value,
+                      },
+                    })
+                  }
+                  placeholder={
+                    field === 'author'
+                      ? t('artisanAuthorPlaceholder')
+                      : field === 'role'
+                        ? t('artisanRolePlaceholder')
+                        : t('artisanCountryPlaceholder')
+                  }
+                />
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                onChange({ artisanQuote: undefined });
+                setIsArtisanQuoteOpen(false);
+              }}
+              className="text-avs-accent/45 inline-flex items-center gap-1.5 text-xs transition-colors hover:text-red-500"
+            >
+              <X size={12} /> {t('removeArtisanQuote')}
+            </button>
           </div>
-        </div>
-      </Field>
+        </Field>
+      ) : (
+        <button
+          type="button"
+          onClick={() => setIsArtisanQuoteOpen(true)}
+          className="border-avs-accent/10 text-avs-accent/55 hover:border-avs-primary/25 hover:text-avs-primary inline-flex items-center gap-2 rounded-xl border border-dashed px-4 py-3 text-sm font-medium transition-colors"
+        >
+          <Plus size={15} /> {t('addArtisanQuote')}
+        </button>
+      )}
 
       {/* ── Sources ───────────────────────────────────────────────────────── */}
       <Field label={t('sourcesLabel')} required error={errors['sources']}>

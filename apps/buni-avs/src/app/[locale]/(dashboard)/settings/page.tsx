@@ -12,6 +12,7 @@ import { useTranslations } from '@/i18n';
 import { userService } from '@/features/user/services/user.service';
 import { useToast } from '@/components/feedback';
 import { useLogout } from '@buni/auth';
+import { getUserFacingErrorKey } from '@/core/errors/user-facing-error';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // TYPES & CONFIG
@@ -185,6 +186,7 @@ function PwdField({ id, label, value, onChange, show, onToggle, error, autoCompl
 
 export default function SettingsPage() {
   const t = useTranslations('dashboard.settings');
+  const errorT = useTranslations('errors');
   const { add: addToast, ToastContainer } = useToast();
   const logout = useLogout();
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -325,7 +327,7 @@ export default function SettingsPage() {
       addToast({
         variant: 'error',
         title: 'Erreur de sauvegarde',
-        message: error?.message || 'Impossible de mettre à jour le profil.',
+        message: errorT(getUserFacingErrorKey(error)),
       });
     } finally {
       setSavingProfile(false);
@@ -348,7 +350,7 @@ export default function SettingsPage() {
       setProfile((prev) => ({ ...prev, avatar: updatedUser.avatar || prev.avatar }));
       addToast({ variant: 'success', title: 'Avatar mis à jour', message: 'Votre photo de profil a été changée.' });
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Erreur d\'envoi', message: error?.message || 'Échec de l\'envoi de l\'image.' });
+      addToast({ variant: 'error', title: 'Erreur d\'envoi', message: errorT(getUserFacingErrorKey(error)) });
     } finally {
       setUploadingAvatar(false);
     }
@@ -388,7 +390,7 @@ export default function SettingsPage() {
         setTwoFA(false);
         addToast({ variant: 'success', title: '2FA désactivé', message: 'La double authentification a été désactivée.' });
       } catch (error: any) {
-        addToast({ variant: 'error', title: 'Erreur', message: error?.message || 'Impossible de désactiver la 2FA.' });
+        addToast({ variant: 'error', title: 'Erreur', message: errorT(getUserFacingErrorKey(error)) });
       } finally {
         setLoading2FA(false);
       }
@@ -402,7 +404,7 @@ export default function SettingsPage() {
       setTwoFASetup(setup);
       setShow2FAModal(true);
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Erreur 2FA', message: error?.message || 'Impossible d\'initier la configuration 2FA.' });
+      addToast({ variant: 'error', title: 'Erreur 2FA', message: errorT(getUserFacingErrorKey(error)) });
     } finally {
       setLoading2FA(false);
     }
@@ -424,7 +426,7 @@ export default function SettingsPage() {
       setTwoFACode('');
       addToast({ variant: 'success', title: '2FA Activé', message: 'Votre compte est désormais sécurisé avec la double authentification.' });
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Code incorrect', message: error?.message || 'Code de vérification invalide.' });
+      addToast({ variant: 'error', title: 'Code incorrect', message: errorT(getUserFacingErrorKey(error)) });
     } finally {
       setLoading2FA(false);
     }
@@ -486,8 +488,9 @@ export default function SettingsPage() {
       setTimeout(() => setPwdSaved(false), 3000);
     } catch (error: any) {
       setSavingPwd(false);
-      setPwdError(error.message || 'Échec de mise à jour du mot de passe');
-      addToast({ variant: 'error', title: 'Erreur', message: error.message || 'Impossible de modifier le mot de passe' });
+      const message = errorT(getUserFacingErrorKey(error));
+      setPwdError(message);
+      addToast({ variant: 'error', title: 'Erreur', message });
     }
   };
 
@@ -508,7 +511,7 @@ export default function SettingsPage() {
 
       addToast({ variant: 'success', title: 'Export téléchargé', message: 'Vos données RGPD ont été exportées en JSON.' });
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Erreur d\'exportation', message: error?.message || 'Impossible de générer l\'export de données.' });
+      addToast({ variant: 'error', title: 'Erreur d\'exportation', message: errorT(getUserFacingErrorKey(error)) });
     } finally {
       setExportingData(false);
     }
@@ -524,7 +527,7 @@ export default function SettingsPage() {
         logout();
       }, 1500);
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Erreur', message: error?.message || 'Impossible de désactiver le compte.' });
+      addToast({ variant: 'error', title: 'Erreur', message: errorT(getUserFacingErrorKey(error)) });
       setDeactivating(false);
     }
   };
@@ -544,7 +547,7 @@ export default function SettingsPage() {
         logout();
       }, 1500);
     } catch (error: any) {
-      addToast({ variant: 'error', title: 'Erreur', message: error?.message || 'Impossible de supprimer le compte.' });
+      addToast({ variant: 'error', title: 'Erreur', message: errorT(getUserFacingErrorKey(error)) });
       setDeleting(false);
     }
   };

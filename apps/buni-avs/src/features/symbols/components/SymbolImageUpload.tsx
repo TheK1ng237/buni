@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { ImagePlus, Upload, X } from 'lucide-react';
+import { useTranslations } from '@/i18n';
 
 const ACCEPTED_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
@@ -19,6 +20,7 @@ export function SymbolImageUpload({
   onFileChange,
   disabled = false,
 }: SymbolImageUploadProps) {
+  const errorT = useTranslations('errors');
   const inputRef = useRef<HTMLInputElement>(null);
   const [previewUrl, setPreviewUrl] = useState('');
   const [error, setError] = useState('');
@@ -39,11 +41,11 @@ export function SymbolImageUpload({
     setError('');
     if (!candidate) return;
     if (!ACCEPTED_TYPES.includes(candidate.type)) {
-      setError('Format non accepté. Choisissez une image JPEG, PNG, WebP ou GIF.');
+      setError(errorT('unsupportedImageFormat'));
       return;
     }
     if (candidate.size > MAX_FILE_SIZE) {
-      setError('L’image dépasse la taille maximale de 5 Mo.');
+      setError(errorT('imageSize', { max: 5 }));
       return;
     }
     onFileChange(candidate);
