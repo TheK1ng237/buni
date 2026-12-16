@@ -31,6 +31,8 @@ export function PatternsContent() {
         const mergedPatterns = [...PATTERNS_DOCS];
 
         for (const backendPattern of backendPatterns) {
+          if (backendPattern.status?.toUpperCase() !== 'PUBLISHED') continue;
+
           const catalogIndex = mergedPatterns.findIndex(
             (pattern) => pattern.id === backendPattern.id || pattern.slug === backendPattern.slug
           );

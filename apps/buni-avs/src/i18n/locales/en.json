@@ -2826,6 +2826,8 @@
       "svgUploadLabel": "Pattern SVG File",
       "dragDropOrClick": "Drag & drop your SVG file or click to browse",
       "maxSizeHint": "SVG format only (max 2MB)",
+      "imageTooLarge": "Image is too large (2 MB maximum).",
+      "symbolImageMaxSizeHint": "JPEG, PNG, WebP or GIF · 2 MB maximum",
       "changeSvg": "Replace SVG",
       "sourcesLabel": "Sources & References",
       "sourcePlaceholder": "https://... or Bibliographic reference",

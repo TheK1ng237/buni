@@ -11,7 +11,8 @@ import { updatePattern, UpdatePatternError } from '../usecases/update-pattern.us
 import { DEFAULT_COLORS, DEFAULT_SYMBOL } from '../constants/pattern.constants';
 
 import type { FieldErrors, Step1Data, Step2Data, Step3Data } from '../types';
-import type { Pattern, PatternColor, PatternSymbol } from '@buni-design/patterns';
+import type { Pattern, PatternColor } from '@buni-design/patterns';
+import type { UploadablePatternSymbol } from '../types/uploads/pattern.upload';
 import type { Route } from 'next';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -221,7 +222,7 @@ export function usePatternForm(initialPattern?: Pattern) {
 
   // ── Symbol management ──────────────────────────────────────────────────────
 
-  const updateSymbol = useCallback((i: number, patch: Partial<PatternSymbol>) => {
+  const updateSymbol = useCallback((i: number, patch: Partial<UploadablePatternSymbol>) => {
     setStep3((f) => {
       const next = [...(f.symbols ?? [])];
       next[i] = { ...next[i]!, ...patch };
@@ -291,7 +292,7 @@ export function usePatternForm(initialPattern?: Pattern) {
         );
       }
 
-      const destination = `/patterns?pattern=${result.id}`;
+      const destination = `/patternsDashboard/${result.slug || result.id}`;
       
       if (initialPattern) {
         toast.add({ variant: 'success', title: 'Motif modifié', message: 'Le motif a été mis à jour avec succès' });

@@ -2785,6 +2785,8 @@
       "svgUploadLabel": "Fichier SVG du motif",
       "dragDropOrClick": "Glissez-déposez votre fichier SVG ou cliquez pour parcourir",
       "maxSizeHint": "Format SVG uniquement (max 2 Mo)",
+      "imageTooLarge": "Image trop volumineuse (2 Mo maximum).",
+      "symbolImageMaxSizeHint": "JPEG, PNG, WebP ou GIF · 2 Mo maximum",
       "changeSvg": "Remplacer le SVG",
       "sourcesLabel": "Sources & Références",
       "sourcePlaceholder": "https://... ou Référence bibliographique",

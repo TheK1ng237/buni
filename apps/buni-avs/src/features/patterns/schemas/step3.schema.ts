@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { MAX_PATTERN_UPLOAD_SIZE_BYTES } from '../types/uploads/pattern.upload';
 
 const ColorSchema = z.object({
   hex: z
@@ -17,7 +18,9 @@ const SymbolSchema = z.object({
   sacred:     z.boolean(),
   imageUrl:   z.string().optional(),
   // File is validated at runtime, not by Zod (browser File API)
-  image:      z.instanceof(File).optional(),
+  image:      z.instanceof(File)
+    .refine((file) => file.size <= MAX_PATTERN_UPLOAD_SIZE_BYTES, 'Image de symbole trop volumineuse (2 Mo maximum).')
+    .optional(),
 });
 
 const ArtisanQuoteSchema = z.object({
